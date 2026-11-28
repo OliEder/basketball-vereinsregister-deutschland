@@ -3675,6 +3675,10 @@
   "path": "halle/nordrhein-westfalen/krefeld/josef-koerver-halle-ricarda-huch-gymnasium/",
   "history": []
  },
+ "102260": {
+  "path": "halle/nordrhein-westfalen/grevenbroich/sued-sh/",
+  "history": []
+ },
  "102261": {
   "path": "halle/nordrhein-westfalen/essen/sporthalle-am-bueckmannshof/",
   "history": []
@@ -7801,6 +7805,10 @@
   "path": "halle/niedersachsen/neustadt/stockhausenhalle/",
   "history": []
  },
+ "107159": {
+  "path": "halle/nordrhein-westfalen/frechen/turnhalle-ringschule/",
+  "history": []
+ },
  "107174": {
   "path": "halle/sachsen/dresden/bertold-brecht-gymnasium/",
   "history": []
@@ -10068,8 +10076,10 @@
   "history": []
  },
  "108642": {
-  "path": "halle/weitere/frankenberg/sh-sportzentrum-frankenberg/",
-  "history": []
+  "path": "halle/sachsen/frankenberg/sh-sportzentrum-frankenberg/",
+  "history": [
+   "halle/weitere/frankenberg/sh-sportzentrum-frankenberg/"
+  ]
  },
  "108648": {
   "path": "halle/nordrhein-westfalen/koeln/emanuel-grundschule-koeln/",
@@ -12317,6 +12327,10 @@
  },
  "109560": {
   "path": "halle/hessen/darmstadt/ludwigshoeh-halle/",
+  "history": []
+ },
+ "109563": {
+  "path": "halle/baden-wuerttemberg/heidelberg/sporthalle-geschwister-scholl-schule/",
   "history": []
  }
 }
