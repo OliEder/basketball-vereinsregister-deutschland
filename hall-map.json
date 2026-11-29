@@ -6567,6 +6567,10 @@
   "path": "halle/nordrhein-westfalen/bielefeld/tsve-sporthalle/",
   "history": []
  },
+ "106225": {
+  "path": "halle/nordrhein-westfalen/wuerselen/turnhalle-staedtisches-gymnasium/",
+  "history": []
+ },
  "106228": {
   "path": "halle/sachsen/freiberg/schachtweghalle/",
   "history": []
@@ -10703,6 +10707,10 @@
   "path": "halle/niedersachsen/langenhagen/gymnasium-langenhagen-108927/",
   "history": []
  },
+ "108929": {
+  "path": "halle/bundesweit/hamburg/trainingszentrum-harburg/",
+  "history": []
+ },
  "108930": {
   "path": "halle/niedersachsen/lehrte/sporthalle-ahlten/",
   "history": []
@@ -11699,6 +11707,10 @@
  },
  "109325": {
   "path": "halle/nordrhein-westfalen/huerth/gymnasium-bonnstrasse-drittelfeld/",
+  "history": []
+ },
+ "109327": {
+  "path": "halle/saarland/merzig/sporthalle-am-bbz/",
   "history": []
  },
  "109328": {
