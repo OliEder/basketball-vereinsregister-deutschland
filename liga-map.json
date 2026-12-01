@@ -419,6 +419,10 @@
   "path": "liga/deutscher-rollstuhlbasketball/rollstuhl-basketball-deutschland-pokal-achtelfinale/",
   "history": []
  },
+ "52978": {
+  "path": "liga/deutscher-rollstuhlbasketball/rollstuhl-basketball-deutschland-pokal-viertelfinale/",
+  "history": []
+ },
  "53030": {
   "path": "liga/baden-wuerttemberg/bbw2-bezirkspokal-maenner-ue35/",
   "history": []
@@ -1281,6 +1285,30 @@
  },
  "53645": {
   "path": "liga/nordrhein-westfalen/erftliga-maennlich-u16/",
+  "history": []
+ },
+ "53646": {
+  "path": "liga/nordrhein-westfalen/bezirksliga-pl-runde-weibliche-u16/",
+  "history": []
+ },
+ "53647": {
+  "path": "liga/nordrhein-westfalen/bezirksliga-endrunde-weibliche-u16/",
+  "history": []
+ },
+ "53648": {
+  "path": "liga/nordrhein-westfalen/bezirksliga-endrunde-weibliche-u14/",
+  "history": []
+ },
+ "53649": {
+  "path": "liga/nordrhein-westfalen/bezirksliga-pl-runde-weibliche-u14/",
+  "history": []
+ },
+ "53650": {
+  "path": "liga/nordrhein-westfalen/bezirksliga-pl-runde-weibliche-u12/",
+  "history": []
+ },
+ "53651": {
+  "path": "liga/nordrhein-westfalen/bezirksliga-endrunde-weibliche-u12/",
   "history": []
  },
  "53663": {
@@ -2471,6 +2499,14 @@
   "path": "liga/bayern/bayernliga-u14-weiblich-einteilungsrunde-sued/",
   "history": []
  },
+ "54324": {
+  "path": "liga/bayern/bayernliga-u14-maennlich-hauptrunde/",
+  "history": []
+ },
+ "54326": {
+  "path": "liga/bayern/bayernliga-u14-weiblich-hauptrunde/",
+  "history": []
+ },
  "54348": {
   "path": "liga/bayern/landesliga-u20-maennlich-nord/",
   "history": []
@@ -2493,6 +2529,14 @@
  },
  "54354": {
   "path": "liga/bayern/landesliga-u12-weiblich-nord/",
+  "history": []
+ },
+ "54355": {
+  "path": "liga/bayern/landesliga-u18-maennlich-nord-a/",
+  "history": []
+ },
+ "54356": {
+  "path": "liga/bayern/landesliga-u18-maennlich-nord-b/",
   "history": []
  },
  "54372": {
@@ -6663,6 +6707,10 @@
   "path": "liga/niedersachsen/regionspokal-goettingen-herren/",
   "history": []
  },
+ "56406": {
+  "path": "liga/nordrhein-westfalen/bezirksliga-endrunde-weibliche-u18/",
+  "history": []
+ },
  "56408": {
   "path": "liga/hessen/landesverbandsturnier/",
   "history": []
@@ -7659,6 +7707,86 @@
  },
  "56796": {
   "path": "liga/nordrhein-westfalen/2-kreisliga-herren-platzierungsrunde/",
+  "history": []
+ },
+ "56798": {
+  "path": "liga/bayern/bezirksliga-u8-mix-a/",
+  "history": []
+ },
+ "56799": {
+  "path": "liga/bayern/bezirksliga-u8-mix-b/",
+  "history": []
+ },
+ "56800": {
+  "path": "liga/bayern/bezirksklasse-u8-mix-a/",
+  "history": []
+ },
+ "56801": {
+  "path": "liga/bayern/bezirksklasse-u8-mix-b/",
+  "history": []
+ },
+ "56803": {
+  "path": "liga/bayern/bezirksoberliga-u10-mix/",
+  "history": []
+ },
+ "56804": {
+  "path": "liga/bayern/bezirksliga-u10-mix/",
+  "history": []
+ },
+ "56806": {
+  "path": "liga/bayern/bezirksklasse-u10-mix-a/",
+  "history": []
+ },
+ "56807": {
+  "path": "liga/bayern/bezirksklasse-u10-mix-b/",
+  "history": []
+ },
+ "56808": {
+  "path": "liga/bayern/kreisliga-u10-mix/",
+  "history": []
+ },
+ "56809": {
+  "path": "liga/bayern/kreisklasse-u10-mix/",
+  "history": []
+ },
+ "56810": {
+  "path": "liga/bayern/bezirksoberliga-u12-mix/",
+  "history": []
+ },
+ "56811": {
+  "path": "liga/bayern/bezirksliga-u12-mix/",
+  "history": []
+ },
+ "56812": {
+  "path": "liga/bayern/bezirksklasse-u12-mix/",
+  "history": []
+ },
+ "56814": {
+  "path": "liga/bayern/kreisliga-u12-mix-b/",
+  "history": []
+ },
+ "56815": {
+  "path": "liga/bayern/kreisklasse-u12-mix-a/",
+  "history": []
+ },
+ "56817": {
+  "path": "liga/bayern/kreisliga-u12-mix-a/",
+  "history": []
+ },
+ "56818": {
+  "path": "liga/baden-wuerttemberg/bbw1-u12w-landesliga-rueckrunde/",
+  "history": []
+ },
+ "56819": {
+  "path": "liga/nordrhein-westfalen/kreispokal-u16-maennlich-gruppe-1/",
+  "history": []
+ },
+ "56820": {
+  "path": "liga/nordrhein-westfalen/kreispokal-u16-maennlich-gruppe-2/",
+  "history": []
+ },
+ "56821": {
+  "path": "liga/baden-wuerttemberg/bbw1-u12w-bezirksliga-rueckrunde/",
   "history": []
  }
 }
