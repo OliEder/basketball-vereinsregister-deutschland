@@ -515,6 +515,22 @@
   "path": "liga/baden-wuerttemberg/bbw2-u10-herbstrunde/",
   "history": []
  },
+ "53063": {
+  "path": "liga/baden-wuerttemberg/bbw2-u12-sued-bronze/",
+  "history": []
+ },
+ "53064": {
+  "path": "liga/baden-wuerttemberg/bbw2-u12-sued-gold/",
+  "history": []
+ },
+ "53065": {
+  "path": "liga/baden-wuerttemberg/bbw2-u12-sued-silber/",
+  "history": []
+ },
+ "53066": {
+  "path": "liga/baden-wuerttemberg/bbw2-u12-sued-platin/",
+  "history": []
+ },
  "53073": {
   "path": "liga/baden-wuerttemberg/bbw2-kreispokal-maenner-herbstserie/",
   "history": []
@@ -7769,6 +7785,10 @@
   "path": "liga/bayern/kreisklasse-u12-mix-a/",
   "history": []
  },
+ "56816": {
+  "path": "liga/bayern/kreisklasse-u12-mix-b/",
+  "history": []
+ },
  "56817": {
   "path": "liga/bayern/kreisliga-u12-mix-a/",
   "history": []
@@ -7787,6 +7807,14 @@
  },
  "56821": {
   "path": "liga/baden-wuerttemberg/bbw1-u12w-bezirksliga-rueckrunde/",
+  "history": []
+ },
+ "56822": {
+  "path": "liga/baden-wuerttemberg/u13-pokal/",
+  "history": []
+ },
+ "56823": {
+  "path": "liga/sachsen/landesverbandsturnier-2013-weiblich/",
   "history": []
  }
 }

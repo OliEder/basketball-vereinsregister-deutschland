@@ -3631,6 +3631,10 @@
   "path": "halle/nordrhein-westfalen/lengerich/3-fach-halle-lengerich/",
   "history": []
  },
+ "102240": {
+  "path": "halle/nordrhein-westfalen/rheine/halle-der-fuerstenberg-schule/",
+  "history": []
+ },
  "102243": {
   "path": "halle/nordrhein-westfalen/ochtrup/2-fach-halle-am-schulzentrum/",
   "history": []
@@ -4151,6 +4155,10 @@
  },
  "102502": {
   "path": "halle/nordrhein-westfalen/pulheim/3-fach-halle-gymnasium-brauweiler/",
+  "history": []
+ },
+ "102503": {
+  "path": "halle/nordrhein-westfalen/aachen/einhard-gymnasium-halle-1/",
   "history": []
  },
  "102504": {
@@ -5111,6 +5119,10 @@
  },
  "103182": {
   "path": "halle/nordrhein-westfalen/koeln/grundschule-koeln-worringen/",
+  "history": []
+ },
+ "103183": {
+  "path": "halle/nordrhein-westfalen/koeln/turnhalle-des-elisabeth-von-thueringen-gymnasiums/",
   "history": []
  },
  "103188": {

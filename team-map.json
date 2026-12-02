@@ -1108,8 +1108,10 @@
   "history": []
  },
  "152332": {
-  "path": "sachsen/dresden/usv-tu-dresden/frauen-2/",
-  "history": []
+  "path": "sachsen/dresden/usv-tu-dresden/frauen-152332/",
+  "history": [
+   "sachsen/dresden/usv-tu-dresden/frauen-2/"
+  ]
  },
  "152620": {
   "path": "sachsen/freiberg/atsv-freiberg/frauen/",
@@ -1136,8 +1138,10 @@
   "history": []
  },
  "152634": {
-  "path": "sachsen/chemnitz/sg-adelsberg/herren-2/",
-  "history": []
+  "path": "sachsen/chemnitz/sg-adelsberg/herren-152634/",
+  "history": [
+   "sachsen/chemnitz/sg-adelsberg/herren-2/"
+  ]
  },
  "152996": {
   "path": "baden-wuerttemberg/remseck/bg-remseck/herren-152996/",
@@ -6570,8 +6574,10 @@
   "history": []
  },
  "158878": {
-  "path": "nordrhein-westfalen/juechen/fsv-juechen-1984/herren-2/",
-  "history": []
+  "path": "nordrhein-westfalen/juechen/fsv-juechen-1984/herren-158878/",
+  "history": [
+   "nordrhein-westfalen/juechen/fsv-juechen-1984/herren-2/"
+  ]
  },
  "158879": {
   "path": "nordrhein-westfalen/duesseldorf/isd-sportverein/herren/",
@@ -6598,8 +6604,10 @@
   "history": []
  },
  "158886": {
-  "path": "nordrhein-westfalen/duesseldorf/djk-tusa-06-duesseldorf/herren-3/",
-  "history": []
+  "path": "nordrhein-westfalen/duesseldorf/djk-tusa-06-duesseldorf/herren-158886/",
+  "history": [
+   "nordrhein-westfalen/duesseldorf/djk-tusa-06-duesseldorf/herren-3/"
+  ]
  },
  "158887": {
   "path": "nordrhein-westfalen/duesseldorf/tv-grafenberg-1888/herren-158887/",
@@ -7006,8 +7014,10 @@
   "history": []
  },
  "159157": {
-  "path": "nordrhein-westfalen/duesseldorf/djk-tusa-06-duesseldorf/herren-2/",
-  "history": []
+  "path": "nordrhein-westfalen/duesseldorf/djk-tusa-06-duesseldorf/herren-159157/",
+  "history": [
+   "nordrhein-westfalen/duesseldorf/djk-tusa-06-duesseldorf/herren-2/"
+  ]
  },
  "159170": {
   "path": "nordrhein-westfalen/krefeld/huelser-sportverein/herren/",
@@ -9170,8 +9180,10 @@
   "history": []
  },
  "160737": {
-  "path": "hamburg/hamburg/sc-alstertal-langenhorn/frauen-2/",
-  "history": []
+  "path": "hamburg/hamburg/sc-alstertal-langenhorn/frauen-160737/",
+  "history": [
+   "hamburg/hamburg/sc-alstertal-langenhorn/frauen-2/"
+  ]
  },
  "160738": {
   "path": "hamburg/wedel/sc-rist-wedel/frauen-160738/",
@@ -9250,16 +9262,20 @@
   "history": []
  },
  "160761": {
-  "path": "hamburg/hamburg/eimsbuetteler-turnverband/frauen-2/",
-  "history": []
+  "path": "hamburg/hamburg/eimsbuetteler-turnverband/frauen-160761/",
+  "history": [
+   "hamburg/hamburg/eimsbuetteler-turnverband/frauen-2/"
+  ]
  },
  "160762": {
   "path": "hamburg/hamburg/eimsbuetteler-turnverband/frauen/",
   "history": []
  },
  "160764": {
-  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/frauen-2/",
-  "history": []
+  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/frauen-160764/",
+  "history": [
+   "hamburg/lueneburg/mtv-treubund-lueneburg/frauen-2/"
+  ]
  },
  "160766": {
   "path": "hamburg/hamburg/sc-ottensen/frauen/",
@@ -9294,8 +9310,10 @@
   "history": []
  },
  "160777": {
-  "path": "hamburg/hamburg/walddoerfer-sportverein/herren-2/",
-  "history": []
+  "path": "hamburg/hamburg/walddoerfer-sportverein/herren-160777/",
+  "history": [
+   "hamburg/hamburg/walddoerfer-sportverein/herren-2/"
+  ]
  },
  "160779": {
   "path": "hamburg/seevetal/bg-harburg-hittfeld/herren-160779/",
@@ -9362,8 +9380,10 @@
   "history": []
  },
  "160805": {
-  "path": "hamburg/hamburg/walddoerfer-sportverein/frauen-2/",
-  "history": []
+  "path": "hamburg/hamburg/walddoerfer-sportverein/frauen-160805/",
+  "history": [
+   "hamburg/hamburg/walddoerfer-sportverein/frauen-2/"
+  ]
  },
  "160806": {
   "path": "hamburg/hamburg/atsv-von-1899/frauen/",
@@ -9726,8 +9746,10 @@
   "history": []
  },
  "161139": {
-  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u14-maennlich-2/",
-  "history": []
+  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u14-maennlich-161139/",
+  "history": [
+   "hamburg/lueneburg/mtv-treubund-lueneburg/u14-maennlich-2/"
+  ]
  },
  "161140": {
   "path": "hamburg/hamburg/sc-condor-von-1956/u14-maennlich/",
@@ -13738,11 +13760,19 @@
   "history": []
  },
  "165414": {
-  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/herren-2/",
-  "history": []
+  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/herren-165414/",
+  "history": [
+   "hamburg/lueneburg/mtv-treubund-lueneburg/herren-2/"
+  ]
  },
  "165416": {
-  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/herren-3/",
+  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/herren-165416/",
+  "history": [
+   "hamburg/lueneburg/mtv-treubund-lueneburg/herren-3/"
+  ]
+ },
+ "165420": {
+  "path": "hamburg/hamburg/niendorfer-tsv-von-1919/u20-maennlich/",
   "history": []
  },
  "165434": {
@@ -14672,8 +14702,10 @@
   "history": []
  },
  "165876": {
-  "path": "hamburg/hamburg/walddoerfer-sportverein/u14-maennlich-2/",
-  "history": []
+  "path": "hamburg/hamburg/walddoerfer-sportverein/u14-maennlich-165876/",
+  "history": [
+   "hamburg/hamburg/walddoerfer-sportverein/u14-maennlich-2/"
+  ]
  },
  "165877": {
   "path": "hamburg/buchholz/blau-weiss-buchholz/u14-maennlich/",
@@ -14826,8 +14858,10 @@
   "history": []
  },
  "165994": {
-  "path": "sachsen/dresden/usv-tu-dresden/herren-2/",
-  "history": []
+  "path": "sachsen/dresden/usv-tu-dresden/herren-165994/",
+  "history": [
+   "sachsen/dresden/usv-tu-dresden/herren-2/"
+  ]
  },
  "165995": {
   "path": "sachsen/dresden/usv-tu-dresden/u18-maennlich/",
@@ -16879,6 +16913,10 @@
   "path": "nordrhein-westfalen/koeln/djk-suedwest-20-27-koeln/ue40-maennlich/",
   "history": []
  },
+ "167351": {
+  "path": "schleswig-holstein/rendsburg/basketball-club-rendsburg/senioren/",
+  "history": []
+ },
  "167353": {
   "path": "hessen/wiesbaden/bc-wiesbaden/u10-mix/",
   "history": []
@@ -17331,6 +17369,10 @@
   "path": "sachsen/leipzig/leipzig-lakers/u10-mix/",
   "history": []
  },
+ "167675": {
+  "path": "sachsen/markkleeberg/tsg-markkleeberg-v-1903/u10-mix/",
+  "history": []
+ },
  "167676": {
   "path": "nordrhein-westfalen/euskirchen/djk-konvikt-bad-muenstereifel/herren-167676/",
   "history": [
@@ -17472,8 +17514,10 @@
   "history": []
  },
  "167761": {
-  "path": "mecklenburg-vorpommern/rostock/rostock-seawolves/herren-3/",
-  "history": []
+  "path": "mecklenburg-vorpommern/rostock/rostock-seawolves/herren-167761/",
+  "history": [
+   "mecklenburg-vorpommern/rostock/rostock-seawolves/herren-3/"
+  ]
  },
  "167762": {
   "path": "mecklenburg-vorpommern/rostock/rostock-seawolves/herren/",
@@ -17512,8 +17556,10 @@
   "history": []
  },
  "167781": {
-  "path": "mecklenburg-vorpommern/rostock/rostock-seawolves/u15-weiblich/",
-  "history": []
+  "path": "mecklenburg-vorpommern/rostock/rostock-seawolves/senioren/",
+  "history": [
+   "mecklenburg-vorpommern/rostock/rostock-seawolves/u15-weiblich/"
+  ]
  },
  "167782": {
   "path": "mecklenburg-vorpommern/rostock/rostock-seawolves/u14-mix-167782/",
@@ -17825,6 +17871,10 @@
   "path": "bayern/knetzgau/maintal-baskets-hassberge/u12-mix/",
   "history": []
  },
+ "167941": {
+  "path": "bayern/coburg/bbc-coburg/u8-mix/",
+  "history": []
+ },
  "167945": {
   "path": "niedersachsen/vechta/sc-rasta-vechta/ue35-maennlich/",
   "history": []
@@ -17893,6 +17943,10 @@
   "path": "baden-wuerttemberg/weinheim/bg-tsv-viernheim-tsg-weinheim/u8-mix/",
   "history": []
  },
+ "167988": {
+  "path": "bayern/oberhaid/rsc-concordia-oberhaid/u8-mix/",
+  "history": []
+ },
  "167989": {
   "path": "bayern/coburg/bbc-coburg/u10-mix/",
   "history": []
@@ -17907,6 +17961,18 @@
  },
  "168002": {
   "path": "bayern/kemmern/sc-kemmern-1930/u10-mix/",
+  "history": []
+ },
+ "168003": {
+  "path": "bayern/kemmern/sc-kemmern-1930/u8-mix/",
+  "history": []
+ },
+ "168004": {
+  "path": "bayern/breitenguessbach/tsv-breitenguessbach/u8-mix/",
+  "history": []
+ },
+ "168005": {
+  "path": "bayern/hirschaid/bg-regnitztal/u8-mix/",
   "history": []
  },
  "168007": {
@@ -17929,6 +17995,10 @@
   "path": "hessen/hanau/tg-1837-hanau/u12-mix-168013/",
   "history": []
  },
+ "168019": {
+  "path": "baden-wuerttemberg/heidenheim/sb-heidenheim/ue35-weiblich/",
+  "history": []
+ },
  "168026": {
   "path": "sachsen-anhalt/wolmirstedt/baskets-wolmirstedt/u10-mix/",
   "history": []
@@ -17943,6 +18013,14 @@
  },
  "168031": {
   "path": "sachsen-anhalt/weissenfels/mbc-weissenfels/u10-mix/",
+  "history": []
+ },
+ "168035": {
+  "path": "baden-wuerttemberg/heidelberg/sg-heidelberg-kirchheim/ue35-maennlich/",
+  "history": []
+ },
+ "168036": {
+  "path": "baden-wuerttemberg/wiesloch/tsg-1885-wiesloch/ue35-maennlich/",
   "history": []
  },
  "168043": {
@@ -18730,36 +18808,50 @@
   "history": []
  },
  "168891": {
-  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u18-maennlich-2/",
-  "history": []
+  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u18-maennlich-168891/",
+  "history": [
+   "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u18-maennlich-2/"
+  ]
  },
  "168892": {
-  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u18-maennlich-3/",
-  "history": []
+  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u18-maennlich-168892/",
+  "history": [
+   "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u18-maennlich-3/"
+  ]
  },
  "168893": {
-  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/herren-2/",
-  "history": []
+  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/herren/",
+  "history": [
+   "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/herren-2/"
+  ]
  },
  "168894": {
-  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/herren-3/",
-  "history": []
+  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/herren-168894/",
+  "history": [
+   "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/herren-3/"
+  ]
  },
  "168895": {
-  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/herren-4/",
-  "history": []
+  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/herren-168895/",
+  "history": [
+   "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/herren-4/"
+  ]
  },
  "168896": {
-  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/herren-5/",
-  "history": []
+  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/herren-168896/",
+  "history": [
+   "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/herren-5/"
+  ]
  },
  "168899": {
   "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u16-maennlich/",
   "history": []
  },
  "168900": {
-  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u16-maennlich-2/",
-  "history": []
+  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u16-maennlich-168900/",
+  "history": [
+   "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u16-maennlich-2/"
+  ]
  },
  "168901": {
   "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u16-maennlich-3/",
@@ -18770,8 +18862,10 @@
   "history": []
  },
  "168903": {
-  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u14-mix-2/",
-  "history": []
+  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u14-mix-168903/",
+  "history": [
+   "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u14-mix-2/"
+  ]
  },
  "168904": {
   "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u14-mix-3/",
@@ -18782,8 +18876,10 @@
   "history": []
  },
  "168906": {
-  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u12-mix-2/",
-  "history": []
+  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u12-mix-168906/",
+  "history": [
+   "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u12-mix-2/"
+  ]
  },
  "168907": {
   "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u10-mix/",
@@ -18794,8 +18890,10 @@
   "history": []
  },
  "168909": {
-  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u16-maennlich-4/",
-  "history": []
+  "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u16-maennlich-168909/",
+  "history": [
+   "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u16-maennlich-4/"
+  ]
  },
  "168910": {
   "path": "nordrhein-westfalen/duesseldorf/sg-art-giants-duesseldorf/u14-mix-4/",
@@ -19390,8 +19488,10 @@
   "history": []
  },
  "174216": {
-  "path": "nordrhein-westfalen/duesseldorf/djk-tusa-06-duesseldorf/u12-mix-2/",
-  "history": []
+  "path": "nordrhein-westfalen/duesseldorf/djk-tusa-06-duesseldorf/u12-mix-174216/",
+  "history": [
+   "nordrhein-westfalen/duesseldorf/djk-tusa-06-duesseldorf/u12-mix-2/"
+  ]
  },
  "174217": {
   "path": "nordrhein-westfalen/duesseldorf/djk-tusa-06-duesseldorf/u14-mix-2/",
@@ -19511,6 +19611,10 @@
  },
  "175117": {
   "path": "bayern/vierkirchen/sc-vierkirchen/u14-weiblich/",
+  "history": []
+ },
+ "175240": {
+  "path": "mecklenburg-vorpommern/rostock/rostock-seawolves/senioren-175240/",
   "history": []
  },
  "175251": {
@@ -20039,6 +20143,10 @@
   "path": "bayern/bamberg/djk-don-bosco-bamberg/frauen-182918/",
   "history": []
  },
+ "182943": {
+  "path": "bayern/bamberg/djk-don-bosco-bamberg/u8-mix/",
+  "history": []
+ },
  "182986": {
   "path": "bayern/bamberg/djk-don-bosco-bamberg/u12-weiblich/",
   "history": []
@@ -20139,6 +20247,10 @@
   "path": "saarland/saarbruecken/tus-herrensohr/u16-maennlich/",
   "history": []
  },
+ "184082": {
+  "path": "saarland/saarbruecken/tus-herrensohr/herren-184082/",
+  "history": []
+ },
  "184093": {
   "path": "saarland/saarbruecken/tus-herrensohr/frauen-184093/",
   "history": []
@@ -20157,6 +20269,10 @@
  },
  "184338": {
   "path": "bayern/baunach/fc-baunach-1911/herren-184338/",
+  "history": []
+ },
+ "184371": {
+  "path": "bayern/baunach/fc-baunach-1911/u8-mix/",
   "history": []
  },
  "184421": {
@@ -20317,6 +20433,10 @@
  },
  "187142": {
   "path": "niedersachsen/seesen/mtv-seesen/u18-maennlich/",
+  "history": []
+ },
+ "187175": {
+  "path": "niedersachsen/wedemark/mtv-mellendorf/ue40-maennlich/",
   "history": []
  },
  "187177": {
@@ -20481,6 +20601,10 @@
  },
  "188903": {
   "path": "nordrhein-westfalen/freudenberg-bueschergrund/tv-freudenberg-von-1894/u18-maennlich/",
+  "history": []
+ },
+ "188939": {
+  "path": "niedersachsen/westerstede/tsg-westerstede/u12-maennlich-188939/",
   "history": []
  },
  "188951": {
@@ -21431,6 +21555,10 @@
   "path": "niedersachsen/vechta/sc-rasta-vechta/u14-maennlich-201327/",
   "history": []
  },
+ "201386": {
+  "path": "niedersachsen/vechta/sc-rasta-vechta/ue40-maennlich/",
+  "history": []
+ },
  "201500": {
   "path": "niedersachsen/gifhorn/mtv-gifhorn/u12-maennlich/",
   "history": []
@@ -21543,6 +21671,10 @@
  },
  "202726": {
   "path": "bayern/sonthofen/tsv-sonthofen/u18-maennlich/",
+  "history": []
+ },
+ "202794": {
+  "path": "bayern/bamberg/ttl-basketball-bamberg/u8-mix/",
   "history": []
  },
  "202846": {
@@ -24031,6 +24163,10 @@
   "path": "saarland/illingen/tv-1894-illingen/herren-235119/",
   "history": []
  },
+ "235125": {
+  "path": "saarland/illingen/tv-1894-illingen/herren-235125/",
+  "history": []
+ },
  "235137": {
   "path": "saarland/illingen/tv-1894-illingen/frauen-235137/",
   "history": []
@@ -24085,6 +24221,10 @@
  },
  "235512": {
   "path": "sachsen-anhalt/magdeburg/usc-magdeburg/u16-weiblich/",
+  "history": []
+ },
+ "235530": {
+  "path": "sachsen-anhalt/magdeburg/usc-magdeburg/u18-weiblich/",
   "history": []
  },
  "235695": {
@@ -24208,16 +24348,22 @@
   "history": []
  },
  "237210": {
-  "path": "hamburg/hamburg/walddoerfer-sportverein/u14-weiblich-2/",
-  "history": []
+  "path": "hamburg/hamburg/walddoerfer-sportverein/u14-weiblich-237210/",
+  "history": [
+   "hamburg/hamburg/walddoerfer-sportverein/u14-weiblich-2/"
+  ]
  },
  "237216": {
-  "path": "hamburg/hamburg/walddoerfer-sportverein/u16-weiblich-2/",
-  "history": []
+  "path": "hamburg/hamburg/walddoerfer-sportverein/u16-weiblich-237216/",
+  "history": [
+   "hamburg/hamburg/walddoerfer-sportverein/u16-weiblich-2/"
+  ]
  },
  "237221": {
-  "path": "hamburg/hamburg/walddoerfer-sportverein/herren-3/",
-  "history": []
+  "path": "hamburg/hamburg/walddoerfer-sportverein/herren-237221/",
+  "history": [
+   "hamburg/hamburg/walddoerfer-sportverein/herren-3/"
+  ]
  },
  "237261": {
   "path": "nordrhein-westfalen/menden/sv-menden-1864/u14-mix/",
@@ -24325,6 +24471,10 @@
  },
  "238262": {
   "path": "niedersachsen/goettingen/bg-74-goettingen/u16-weiblich/",
+  "history": []
+ },
+ "238369": {
+  "path": "niedersachsen/goettingen/bg-74-goettingen/u10-maennlich-238369/",
   "history": []
  },
  "238374": {
@@ -24583,6 +24733,10 @@
  },
  "242282": {
   "path": "niedersachsen/stade/vfl-stade/u18-maennlich-242282/",
+  "history": []
+ },
+ "242338": {
+  "path": "baden-wuerttemberg/renningen/tsv-malmsheim/u12-mix/",
   "history": []
  },
  "242370": {
@@ -25051,13 +25205,19 @@
   "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u18-weiblich/",
   "history": []
  },
+ "248549": {
+  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u20-weiblich/",
+  "history": []
+ },
  "248580": {
   "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u12-maennlich-248580/",
   "history": []
  },
  "248585": {
-  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u18-maennlich-2/",
-  "history": []
+  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u18-maennlich-248585/",
+  "history": [
+   "hamburg/lueneburg/mtv-treubund-lueneburg/u18-maennlich-2/"
+  ]
  },
  "248596": {
   "path": "nordrhein-westfalen/ratingen/tus-lintorf-1908/u12-mix/",
@@ -25203,6 +25363,10 @@
   "path": "baden-wuerttemberg/leimen/kusg-leimen/u12-maennlich/",
   "history": []
  },
+ "250996": {
+  "path": "baden-wuerttemberg/leimen/kusg-leimen/ue35-maennlich/",
+  "history": []
+ },
  "251046": {
   "path": "baden-wuerttemberg/leimen/kusg-leimen/u18-maennlich-2/",
   "history": []
@@ -25233,6 +25397,10 @@
  },
  "251633": {
   "path": "bayern/schwandorf/tsv-1880-schwandorf/u18-maennlich/",
+  "history": []
+ },
+ "251696": {
+  "path": "niedersachsen/bovenden/sv-bovenden/u10-maennlich/",
   "history": []
  },
  "251703": {
@@ -26389,6 +26557,10 @@
   "path": "hamburg/hamburg/bg-hamburg-west/u14-maennlich-266173/",
   "history": []
  },
+ "266296": {
+  "path": "sachsen-anhalt/wolmirstedt/baskets-wolmirstedt/u18-weiblich/",
+  "history": []
+ },
  "266349": {
   "path": "niedersachsen/spelle/scsv-spelle-venhaus/u12-maennlich/",
   "history": []
@@ -26597,6 +26769,10 @@
  },
  "270493": {
   "path": "hamburg/hamburg/sc-alstertal-langenhorn/u18-weiblich/",
+  "history": []
+ },
+ "270515": {
+  "path": "hamburg/hamburg/sc-alstertal-langenhorn/u20-weiblich/",
   "history": []
  },
  "270555": {
@@ -27098,8 +27274,10 @@
   "history": []
  },
  "278922": {
-  "path": "hamburg/hamburg/niendorfer-tsv-von-1919/herren-2/",
-  "history": []
+  "path": "hamburg/hamburg/niendorfer-tsv-von-1919/herren-278922/",
+  "history": [
+   "hamburg/hamburg/niendorfer-tsv-von-1919/herren-2/"
+  ]
  },
  "279083": {
   "path": "nordrhein-westfalen/mettmann/mettmann-sport/u10-mix-279083/",
@@ -27571,6 +27749,14 @@
   "path": "saarland/saarlouis/djk-saarlouis-roden/herren-290426/",
   "history": []
  },
+ "290431": {
+  "path": "saarland/saarlouis/djk-saarlouis-roden/herren-290431/",
+  "history": []
+ },
+ "290436": {
+  "path": "saarland/saarlouis/djk-saarlouis-roden/frauen-290436/",
+  "history": []
+ },
  "290443": {
   "path": "saarland/saarlouis/djk-saarlouis-roden/u12-mix-290443/",
   "history": []
@@ -27629,6 +27815,10 @@
  },
  "291173": {
   "path": "hamburg/pinneberg/bg-halstenbek-pinneberg/u16-maennlich/",
+  "history": []
+ },
+ "291183": {
+  "path": "hamburg/pinneberg/bg-halstenbek-pinneberg/u20-maennlich/",
   "history": []
  },
  "291367": {
@@ -27729,6 +27919,10 @@
  },
  "292686": {
   "path": "nordrhein-westfalen/koeln/rheinstars-koeln/u14-mix-292686/",
+  "history": []
+ },
+ "292722": {
+  "path": "nordrhein-westfalen/wuppertal/sg-sued-west-baskets-wuppertal/u12-mix-292722/",
   "history": []
  },
  "292822": {
@@ -28259,6 +28453,10 @@
   "path": "sachsen-anhalt/magdeburg/1-magdeburger-basketballclub/u10-mix/",
   "history": []
  },
+ "310006": {
+  "path": "baden-wuerttemberg/weinheim/bg-tsv-viernheim-tsg-weinheim/ue35-maennlich/",
+  "history": []
+ },
  "310012": {
   "path": "hessen/kassel/act-kassel/u12-mix-310012/",
   "history": []
@@ -28507,6 +28705,10 @@
  },
  "310370": {
   "path": "nordrhein-westfalen/luebbecke/tus-von-1865-luebbecke/u18-maennlich/",
+  "history": []
+ },
+ "310373": {
+  "path": "baden-wuerttemberg/stuttgart/tus-stuttgart/u13-maennlich/",
   "history": []
  },
  "310379": {
@@ -28955,6 +29157,10 @@
   "path": "sachsen/ottendorf-okrilla/bbc-ottendorf-okrilla/u14-maennlich-310677/",
   "history": []
  },
+ "310679": {
+  "path": "rheinland-pfalz/bitburg/tv-bitburg/u14-weiblich/",
+  "history": []
+ },
  "310733": {
   "path": "niedersachsen/hannover/linden-dudes/u16-maennlich/",
   "history": []
@@ -29214,8 +29420,10 @@
   "history": []
  },
  "310901": {
-  "path": "hamburg/hamburg/hamburg-towers/herren-2/",
-  "history": []
+  "path": "hamburg/hamburg/hamburg-towers/herren-310901/",
+  "history": [
+   "hamburg/hamburg/hamburg-towers/herren-2/"
+  ]
  },
  "310905": {
   "path": "hamburg/hamburg/hamburg-towers/herren/",
@@ -29250,8 +29458,10 @@
   "history": []
  },
  "310926": {
-  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u16-maennlich-2/",
-  "history": []
+  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u16-maennlich-310926/",
+  "history": [
+   "hamburg/lueneburg/mtv-treubund-lueneburg/u16-maennlich-2/"
+  ]
  },
  "310927": {
   "path": "niedersachsen/bramsche/tus-bramsche/u8-mix/",
@@ -30111,6 +30321,10 @@
   "path": "baden-wuerttemberg/loerrach/cvjm-loerrach/u10-mix-311527/",
   "history": []
  },
+ "311533": {
+  "path": "baden-wuerttemberg/konstanz/tv-konstanz/ue35-maennlich/",
+  "history": []
+ },
  "311536": {
   "path": "nordrhein-westfalen/duesseldorf/turngemeinde-v-1881-duesseldorf/ue35-maennlich/",
   "history": []
@@ -30755,6 +30969,10 @@
   "path": "niedersachsen/grossefehn/tsv-holtrop/herren/",
   "history": []
  },
+ "312078": {
+  "path": "baden-wuerttemberg/tuebingen/sv-03-tuebingen/u13-maennlich/",
+  "history": []
+ },
  "312100": {
   "path": "bundesweit/wiesbaden/sportverein-rhinos-wiesbaden/senioren-2/",
   "history": []
@@ -30997,8 +31215,16 @@
   "path": "nordrhein-westfalen/essen/crobaskets-essen/u12-mix/",
   "history": []
  },
+ "312301": {
+  "path": "bayern/bischberg/baskets-bischberg/u8-mix/",
+  "history": []
+ },
  "312302": {
   "path": "bayern/nuernberg/atv-1873-frankonia-nuernberg/u14-maennlich/",
+  "history": []
+ },
+ "312303": {
+  "path": "bayern/bayreuth/bbc-bayreuth/u8-mix/",
   "history": []
  },
  "312308": {
@@ -31186,12 +31412,16 @@
   "history": []
  },
  "312392": {
-  "path": "hamburg/hamburg/niendorfer-tsv-von-1919/u16-maennlich-2/",
-  "history": []
+  "path": "hamburg/hamburg/niendorfer-tsv-von-1919/u16-maennlich-312392/",
+  "history": [
+   "hamburg/hamburg/niendorfer-tsv-von-1919/u16-maennlich-2/"
+  ]
  },
  "312395": {
-  "path": "hamburg/hamburg/niendorfer-tsv-von-1919/u14-maennlich-2/",
-  "history": []
+  "path": "hamburg/hamburg/niendorfer-tsv-von-1919/u14-maennlich-312395/",
+  "history": [
+   "hamburg/hamburg/niendorfer-tsv-von-1919/u14-maennlich-2/"
+  ]
  },
  "312396": {
   "path": "hamburg/hamburg/hausbruch-neugrabener-ts/u14-weiblich/",
@@ -31621,6 +31851,14 @@
   "path": "bayern/bad-aibling/tus-bad-aibling-1861/u10-maennlich/",
   "history": []
  },
+ "312697": {
+  "path": "baden-wuerttemberg/weinheim/bg-tsv-viernheim-tsg-weinheim/ue40-maennlich/",
+  "history": []
+ },
+ "312699": {
+  "path": "baden-wuerttemberg/heidenheim/sb-heidenheim/ue40-maennlich/",
+  "history": []
+ },
  "312704": {
   "path": "schleswig-holstein/itzehoe/itzehoe-eagles/u10-mix/",
   "history": []
@@ -31655,6 +31893,10 @@
  },
  "312723": {
   "path": "bayern/bamberg/ttl-basketball-bamberg/u12-mix-312723/",
+  "history": []
+ },
+ "312728": {
+  "path": "hessen/giessen/giessen-pointers/ue35-maennlich/",
   "history": []
  },
  "312729": {
@@ -32172,8 +32414,10 @@
   ]
  },
  "313117": {
-  "path": "nordrhein-westfalen/duesseldorf/djk-tusa-06-duesseldorf/herren-4/",
-  "history": []
+  "path": "nordrhein-westfalen/duesseldorf/djk-tusa-06-duesseldorf/herren-313117/",
+  "history": [
+   "nordrhein-westfalen/duesseldorf/djk-tusa-06-duesseldorf/herren-4/"
+  ]
  },
  "313123": {
   "path": "bayern/ingolstadt/mtv-1881-ingolstadt/u16-maennlich-313123/",
@@ -33560,12 +33804,16 @@
   "history": []
  },
  "313703": {
-  "path": "hamburg/hamburg/niendorfer-tsv-von-1919/u16-maennlich-3/",
-  "history": []
+  "path": "hamburg/hamburg/niendorfer-tsv-von-1919/u16-maennlich-313703/",
+  "history": [
+   "hamburg/hamburg/niendorfer-tsv-von-1919/u16-maennlich-3/"
+  ]
  },
  "313704": {
-  "path": "hamburg/hamburg/niendorfer-tsv-von-1919/u14-maennlich-3/",
-  "history": []
+  "path": "hamburg/hamburg/niendorfer-tsv-von-1919/u14-maennlich-313704/",
+  "history": [
+   "hamburg/hamburg/niendorfer-tsv-von-1919/u14-maennlich-3/"
+  ]
  },
  "313705": {
   "path": "hamburg/hamburg/hamburg-towers/u14-maennlich-313705/",
@@ -34081,6 +34329,10 @@
   "path": "bayern/oberhaid/rsc-concordia-oberhaid/u10-weiblich/",
   "history": []
  },
+ "314038": {
+  "path": "bayern/litzendorf/bg-litzendorf/u8-mix/",
+  "history": []
+ },
  "314043": {
   "path": "nordrhein-westfalen/koeln/djk-suedwest-20-27-koeln/u16-weiblich/",
   "history": []
@@ -34203,6 +34455,10 @@
  },
  "314121": {
   "path": "hessen/bad-homburg-v-d-h/homburger-turngemeinde-1846/u12-weiblich-314121/",
+  "history": []
+ },
+ "314140": {
+  "path": "bayern/hirschaid/bg-regnitztal/u8-mix-314140/",
   "history": []
  },
  "314143": {
@@ -34335,6 +34591,10 @@
  },
  "314236": {
   "path": "baden-wuerttemberg/steinenbronn/tsv-steinenbronn/frauen-2/",
+  "history": []
+ },
+ "314239": {
+  "path": "nordrhein-westfalen/herten/hertener-loewen/u8-mix/",
   "history": []
  },
  "314247": {
@@ -34730,8 +34990,10 @@
   "history": []
  },
  "314488": {
-  "path": "hamburg/hamburg/niendorfer-tsv-von-1919/u18-maennlich-2/",
-  "history": []
+  "path": "hamburg/hamburg/niendorfer-tsv-von-1919/u18-maennlich-314488/",
+  "history": [
+   "hamburg/hamburg/niendorfer-tsv-von-1919/u18-maennlich-2/"
+  ]
  },
  "314490": {
   "path": "hamburg/hamburg/hamburg-towers/u16-maennlich-314490/",
@@ -35343,6 +35605,10 @@
  },
  "314827": {
   "path": "bayern/goldbach/bb-akademie-bayerischer-untermain/u14-maennlich/",
+  "history": []
+ },
+ "314839": {
+  "path": "bayern/bayreuth/bbc-bayreuth/u8-mix-314839/",
   "history": []
  },
  "314840": {
@@ -36303,6 +36569,10 @@
   "path": "nordrhein-westfalen/kempen-st-hubert/vt-kempen-1859/herren/",
   "history": []
  },
+ "316019": {
+  "path": "nordrhein-westfalen/duesseldorf/djk-tusa-06-duesseldorf/u10-mix-316019/",
+  "history": []
+ },
  "316025": {
   "path": "baden-wuerttemberg/reutlingen/tsg-reutlingen/u10-maennlich/",
   "history": []
@@ -36521,6 +36791,10 @@
  },
  "316210": {
   "path": "schleswig-holstein/kaltenkirchen/bsg-kisdorf-kaltenkirchen/frauen/",
+  "history": []
+ },
+ "316218": {
+  "path": "baden-wuerttemberg/stuttgart/mtv-stuttgart/u13-maennlich/",
   "history": []
  },
  "316219": {
@@ -36996,12 +37270,16 @@
   "history": []
  },
  "316476": {
-  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u14-weiblich-2/",
-  "history": []
+  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u14-weiblich-316476/",
+  "history": [
+   "hamburg/lueneburg/mtv-treubund-lueneburg/u14-weiblich-2/"
+  ]
  },
  "316477": {
-  "path": "hamburg/hamburg/walddoerfer-sportverein/u14-weiblich-3/",
-  "history": []
+  "path": "hamburg/hamburg/walddoerfer-sportverein/u14-weiblich-316477/",
+  "history": [
+   "hamburg/hamburg/walddoerfer-sportverein/u14-weiblich-3/"
+  ]
  },
  "316480": {
   "path": "hessen/grossen-linden/tv-1892-grossen-linden/u14-maennlich/",
@@ -37084,8 +37362,10 @@
   "history": []
  },
  "316528": {
-  "path": "hamburg/hamburg/walddoerfer-sportverein/u12-maennlich-3/",
-  "history": []
+  "path": "hamburg/hamburg/walddoerfer-sportverein/u12-maennlich-316528/",
+  "history": [
+   "hamburg/hamburg/walddoerfer-sportverein/u12-maennlich-3/"
+  ]
  },
  "316532": {
   "path": "hamburg/hamburg/eimsbuetteler-turnverband/u10-weiblich/",
@@ -38033,6 +38313,10 @@
   "path": "sachsen/plauen/basketball-club-vogtland/u18-maennlich/",
   "history": []
  },
+ "317013": {
+  "path": "bayern/weismain/tv-1904-weismain/u8-mix/",
+  "history": []
+ },
  "317014": {
   "path": "nordrhein-westfalen/schlangen/vfl-schlangen/u14-mix-2/",
   "history": []
@@ -38150,8 +38434,10 @@
   "history": []
  },
  "317117": {
-  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u14-maennlich-3/",
-  "history": []
+  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u14-maennlich-317117/",
+  "history": [
+   "hamburg/lueneburg/mtv-treubund-lueneburg/u14-maennlich-3/"
+  ]
  },
  "317118": {
   "path": "hessen/oberursel/turnverein-1891-stierstadt/u10-mix/",
@@ -38504,8 +38790,10 @@
   "history": []
  },
  "317452": {
-  "path": "sachsen/chemnitz/sg-adelsberg/herren-3/",
-  "history": []
+  "path": "sachsen/chemnitz/sg-adelsberg/herren-317452/",
+  "history": [
+   "sachsen/chemnitz/sg-adelsberg/herren-3/"
+  ]
  },
  "317453": {
   "path": "nordrhein-westfalen/hennef/hennefer-turnverein-1895/u16-weiblich/",
@@ -38657,6 +38945,10 @@
  },
  "317534": {
   "path": "niedersachsen/stade/vfl-stade/u14-maennlich-317534/",
+  "history": []
+ },
+ "317541": {
+  "path": "nordrhein-westfalen/recklinghausen/citybasket-recklinghausen/u8-mix-317541/",
   "history": []
  },
  "317543": {
@@ -39068,8 +39360,10 @@
   "history": []
  },
  "317786": {
-  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u16-weiblich-2/",
-  "history": []
+  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u16-weiblich-317786/",
+  "history": [
+   "hamburg/lueneburg/mtv-treubund-lueneburg/u16-weiblich-2/"
+  ]
  },
  "317787": {
   "path": "hamburg/pinneberg/bg-halstenbek-pinneberg/u14-weiblich/",
@@ -40079,6 +40373,10 @@
   "path": "bayern/breitenguessbach/tsv-breitenguessbach/u12-mix-318422/",
   "history": []
  },
+ "318430": {
+  "path": "bayern/coburg/bbc-coburg/u8-mix-318430/",
+  "history": []
+ },
  "318435": {
   "path": "nordrhein-westfalen/bochum/tv-gerthe-1911/u10-mix-318435/",
   "history": []
@@ -40089,6 +40387,10 @@
  },
  "318441": {
   "path": "bayern/neustadt-an-der-aisch/ttv-neustadt/u12-mix-318441/",
+  "history": []
+ },
+ "318444": {
+  "path": "sachsen/leipzig/sv-automation-61-leipzig/u10-mix/",
   "history": []
  },
  "318446": {
@@ -40105,6 +40407,10 @@
  },
  "318467": {
   "path": "niedersachsen/hardegsen/hardegsen-baskets-07/u10-maennlich-318467/",
+  "history": []
+ },
+ "318470": {
+  "path": "baden-wuerttemberg/ulm-soeflingen/tsg-soeflingen-1864/ue40-maennlich/",
   "history": []
  },
  "318473": {
@@ -40918,8 +41224,10 @@
   ]
  },
  "319178": {
-  "path": "sachsen/chemnitz/sg-adelsberg/frauen-2/",
-  "history": []
+  "path": "sachsen/chemnitz/sg-adelsberg/frauen-319178/",
+  "history": [
+   "sachsen/chemnitz/sg-adelsberg/frauen-2/"
+  ]
  },
  "319181": {
   "path": "niedersachsen/wilhelmshaven/jade-giants/u16-maennlich-319181/",
@@ -41001,6 +41309,10 @@
   "path": "berlin/berlin/tus-lichterfelde/u10-mix-319220/",
   "history": []
  },
+ "319221": {
+  "path": "nordrhein-westfalen/oberhausen/tv-jahn-1911-koenigshardt/u8-mix/",
+  "history": []
+ },
  "319222": {
   "path": "berlin/berlin/sv-rot-weiss-viktoria-mitte-08/herren-2/",
   "history": []
@@ -41067,6 +41379,10 @@
  },
  "319254": {
   "path": "berlin/berlin/bg-zehlendorf/u18-mix-319254/",
+  "history": []
+ },
+ "319257": {
+  "path": "niedersachsen/leer/fortuna-logabirum/u12-maennlich-319257/",
   "history": []
  },
  "319261": {
@@ -41489,6 +41805,10 @@
    "nordrhein-westfalen/bergisch-gladbach/sg-bergische-loewen/u14-mix-5/"
   ]
  },
+ "319487": {
+  "path": "nordrhein-westfalen/ibbenbueren/tv-ibbenbueren-1860/u8-mix/",
+  "history": []
+ },
  "319488": {
   "path": "nordrhein-westfalen/ibbenbueren/tv-ibbenbueren-1860/u20-maennlich/",
   "history": []
@@ -41700,8 +42020,10 @@
   "history": []
  },
  "319625": {
-  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u16-weiblich-3/",
-  "history": []
+  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u16-weiblich-319625/",
+  "history": [
+   "hamburg/lueneburg/mtv-treubund-lueneburg/u16-weiblich-3/"
+  ]
  },
  "319629": {
   "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u12-weiblich-319629/",
@@ -41997,6 +42319,10 @@
   "path": "nordrhein-westfalen/wuppertal/sg-sued-west-baskets-wuppertal/u14-mix-319813/",
   "history": []
  },
+ "319814": {
+  "path": "hessen/frankfurt-bockenheim/ftg-frankfurt/ue35-weiblich/",
+  "history": []
+ },
  "319815": {
   "path": "berlin/berlin/bc-lions-moabit-21/u11-mix/",
   "history": []
@@ -42288,8 +42614,10 @@
   "history": []
  },
  "320010": {
-  "path": "nordrhein-westfalen/duesseldorf/tsv-urdenbach-1894/u12-mix-2/",
-  "history": []
+  "path": "nordrhein-westfalen/duesseldorf/tsv-urdenbach-1894/u12-mix-320010/",
+  "history": [
+   "nordrhein-westfalen/duesseldorf/tsv-urdenbach-1894/u12-mix-2/"
+  ]
  },
  "320019": {
   "path": "berlin/berlin/bass-berlin/u11-weiblich/",
@@ -42339,6 +42667,10 @@
  },
  "320053": {
   "path": "nordrhein-westfalen/oberhausen/ruhrbaskets-oberhausen/u8-mix/",
+  "history": []
+ },
+ "320054": {
+  "path": "nordrhein-westfalen/oberhausen/ruhrbaskets-oberhausen/u8-mix-320054/",
   "history": []
  },
  "320079": {
@@ -42837,6 +43169,10 @@
  },
  "320747": {
   "path": "niedersachsen/grossburgwedel/ts-grossburgwedel/u16-weiblich/",
+  "history": []
+ },
+ "320756": {
+  "path": "baden-wuerttemberg/kirchheim-teck/vfl-kirchheim-teck/u13-maennlich/",
   "history": []
  },
  "320757": {
@@ -43346,8 +43682,10 @@
   "history": []
  },
  "321012": {
-  "path": "schleswig-holstein/bad-oldesloe/vfl-oldesloe/u14-maennlich-2/",
-  "history": []
+  "path": "schleswig-holstein/bad-oldesloe/vfl-oldesloe/u14-maennlich-321012/",
+  "history": [
+   "schleswig-holstein/bad-oldesloe/vfl-oldesloe/u14-maennlich-2/"
+  ]
  },
  "321013": {
   "path": "schleswig-holstein/bargteheide/tsv-bargteheide/u12-mix-321013/",
@@ -43366,8 +43704,10 @@
   "history": []
  },
  "321019": {
-  "path": "hessen/wiesbaden/bc-wiesbaden/frauen-321019/",
-  "history": []
+  "path": "hessen/wiesbaden/bc-wiesbaden/ue35-weiblich/",
+  "history": [
+   "hessen/wiesbaden/bc-wiesbaden/frauen-321019/"
+  ]
  },
  "321022": {
   "path": "berlin/berlin/ssc-suedwest/u20-mix/",
@@ -44093,6 +44433,10 @@
   "path": "nordrhein-westfalen/monheim/bg-monheim/u10-mix-2/",
   "history": []
  },
+ "321399": {
+  "path": "bayern/bamberg/sg-tsg-post-sv-bamberg/u8-mix/",
+  "history": []
+ },
  "321402": {
   "path": "nordrhein-westfalen/essen/kettwiger-sportverein-70-86/u12-mix/",
   "history": []
@@ -44340,8 +44684,10 @@
   "history": []
  },
  "321469": {
-  "path": "hamburg/hamburg/walddoerfer-sportverein/u14-maennlich-3/",
-  "history": []
+  "path": "hamburg/hamburg/walddoerfer-sportverein/u14-maennlich-321469/",
+  "history": [
+   "hamburg/hamburg/walddoerfer-sportverein/u14-maennlich-3/"
+  ]
  },
  "321470": {
   "path": "mecklenburg-vorpommern/rostock/rostock-seawolves/u13-maennlich/",
@@ -45019,6 +45365,10 @@
   "path": "bayern/litzendorf/bg-litzendorf/ue40-weiblich/",
   "history": []
  },
+ "321816": {
+  "path": "sachsen/leipzig/usc-leipzig/u10-mix-321816/",
+  "history": []
+ },
  "321821": {
   "path": "bayern/pressath/djk-pressath/frauen/",
   "history": []
@@ -45102,8 +45452,10 @@
   "history": []
  },
  "321863": {
-  "path": "berlin/berlin/basket-dragons-marzahn/u15-weiblich/",
-  "history": []
+  "path": "berlin/berlin/basket-dragons-marzahn/senioren/",
+  "history": [
+   "berlin/berlin/basket-dragons-marzahn/u15-weiblich/"
+  ]
  },
  "321864": {
   "path": "berlin/berlin/basket-dragons-marzahn/u17-mix/",
@@ -45357,6 +45709,14 @@
   "path": "nordrhein-westfalen/sprockhoevel/tsg-sprockhoevel-1881/u18-weiblich/",
   "history": []
  },
+ "321959": {
+  "path": "baden-wuerttemberg/wiesloch/tsg-1885-wiesloch/ue35-weiblich/",
+  "history": []
+ },
+ "321961": {
+  "path": "baden-wuerttemberg/ulm-soeflingen/tsg-soeflingen-1864/ue35-maennlich/",
+  "history": []
+ },
  "321962": {
   "path": "sachsen/dresden/usv-tu-dresden/ue40-maennlich/",
   "history": []
@@ -45385,6 +45745,14 @@
   "path": "baden-wuerttemberg/heidelberg/basket-ladies-kurpfalz/u10-weiblich-321982/",
   "history": []
  },
+ "321983": {
+  "path": "bayern/eggolsheim/djk-eggolsheim/u8-mix/",
+  "history": []
+ },
+ "321984": {
+  "path": "bayern/litzendorf/bg-litzendorf/u8-mix-321984/",
+  "history": []
+ },
  "321986": {
   "path": "sachsen/leipzig/basketballverein-leipzig/u10-mix/",
   "history": []
@@ -45394,8 +45762,10 @@
   "history": []
  },
  "321990": {
-  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u18-weiblich-2/",
-  "history": []
+  "path": "hamburg/lueneburg/mtv-treubund-lueneburg/u18-weiblich-321990/",
+  "history": [
+   "hamburg/lueneburg/mtv-treubund-lueneburg/u18-weiblich-2/"
+  ]
  },
  "321994": {
   "path": "hamburg/hamburg/20hoop-hh-eppendorf/u12-maennlich-321994/",
@@ -46467,6 +46837,14 @@
  },
  "322754": {
   "path": "nordrhein-westfalen/essen/etb-schwarz-weiss-essen/u10-weiblich/",
+  "history": []
+ },
+ "322756": {
+  "path": "baden-wuerttemberg/vs-schwenningen/bv-villingen-schwenningen/u13-maennlich/",
+  "history": []
+ },
+ "322757": {
+  "path": "baden-wuerttemberg/stuttgart/spvgg-moehringen-1887/ue35-weiblich/",
   "history": []
  },
  "322764": {
@@ -48365,6 +48743,10 @@
   "path": "nordrhein-westfalen/weitere/djk-sportgemeinschaft-altenessen/u8-mix/",
   "history": []
  },
+ "323349": {
+  "path": "nordrhein-westfalen/weitere/djk-sportgemeinschaft-altenessen/u8-mix-323349/",
+  "history": []
+ },
  "323350": {
   "path": "nordrhein-westfalen/weitere/djk-sportgemeinschaft-altenessen/u10-mix/",
   "history": []
@@ -48629,6 +49011,10 @@
   "path": "berlin/weitere/deutscher-basketball-bund-be/senioren-323427/",
   "history": []
  },
+ "323428": {
+  "path": "baden-wuerttemberg/stuttgart/mtv-stuttgart/ue40-maennlich/",
+  "history": []
+ },
  "323429": {
   "path": "nordrhein-westfalen/herne/herner-turn-club-1880/u12-weiblich-323429/",
   "history": []
@@ -48697,6 +49083,10 @@
   "path": "nordrhein-westfalen/bochum/bc-langendreer/u14-weiblich/",
   "history": []
  },
+ "323455": {
+  "path": "nordrhein-westfalen/essen/etb-schwarz-weiss-essen/u8-mix/",
+  "history": []
+ },
  "323456": {
   "path": "berlin/berlin/tuerkiyemspor-berlin-1978/frauen-323456/",
   "history": []
@@ -48731,6 +49121,10 @@
  },
  "323499": {
   "path": "thueringen/weitere/elster-baskets-greiz/u14-maennlich/",
+  "history": []
+ },
+ "323503": {
+  "path": "niedersachsen/hagen/hagener-sv/ue40-maennlich/",
   "history": []
  },
  "323504": {
@@ -49049,6 +49443,10 @@
   "path": "baden-wuerttemberg/leimen/kusg-leimen/u8-mix-323595/",
   "history": []
  },
+ "323596": {
+  "path": "bayern/buttenheim/fsv-1921-phoenix-buttenheim/u8-mix/",
+  "history": []
+ },
  "323598": {
   "path": "rheinland-pfalz/trier/mjc-trier/u10-mix-323598/",
   "history": []
@@ -49115,6 +49513,62 @@
  },
  "323619": {
   "path": "sachsen/weitere/oberlausitzer-sc-loebau/u16-mix/",
+  "history": []
+ },
+ "323626": {
+  "path": "niedersachsen/salzdahlum/mtv-salzdahlum/ue40-maennlich/",
+  "history": []
+ },
+ "323627": {
+  "path": "niedersachsen/duderstadt/fc-hertha-hilkerode/u10-maennlich/",
+  "history": []
+ },
+ "323632": {
+  "path": "niedersachsen/lengede/turnerbund-lengede/u12-mix/",
+  "history": []
+ },
+ "323633": {
+  "path": "sachsen-anhalt/weitere/ascherslebener-ballsportclub/herren/",
+  "history": []
+ },
+ "323634": {
+  "path": "sachsen-anhalt/weitere/ascherslebener-ballsportclub/u20-maennlich/",
+  "history": []
+ },
+ "323635": {
+  "path": "sachsen-anhalt/weitere/ascherslebener-ballsportclub/u16-maennlich/",
+  "history": []
+ },
+ "323638": {
+  "path": "sachsen-anhalt/weitere/ascherslebener-ballsportclub/u12-maennlich/",
+  "history": []
+ },
+ "323641": {
+  "path": "niedersachsen/goettingen/sc-weende/u10-maennlich-323641/",
+  "history": []
+ },
+ "323642": {
+  "path": "baden-wuerttemberg/leonberg/sv-leonberg-eltingen/u12-mix/",
+  "history": []
+ },
+ "323643": {
+  "path": "hessen/bad-hersfeld/tv-hersfeld-1848/ue40-maennlich/",
+  "history": []
+ },
+ "323649": {
+  "path": "bayern/weidenberg/sv-weidenberg/u8-mix/",
+  "history": []
+ },
+ "323650": {
+  "path": "baden-wuerttemberg/ettlingen/tsv-ettlingen/ue35-weiblich/",
+  "history": []
+ },
+ "323653": {
+  "path": "rheinland-pfalz/trier/mjc-trier/u14-weiblich/",
+  "history": []
+ },
+ "323654": {
+  "path": "rheinland-pfalz/trier/mjc-trier/u14-weiblich-323654/",
   "history": []
  }
 }
