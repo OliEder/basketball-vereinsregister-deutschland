@@ -2519,8 +2519,16 @@
   "path": "liga/bayern/bayernliga-u14-maennlich-hauptrunde/",
   "history": []
  },
+ "54325": {
+  "path": "liga/bayern/bayernliga-u14-maennlich-platzierungsrunde/",
+  "history": []
+ },
  "54326": {
   "path": "liga/bayern/bayernliga-u14-weiblich-hauptrunde/",
+  "history": []
+ },
+ "54327": {
+  "path": "liga/bayern/bayernliga-u14-weiblich-platzierungsrunde/",
   "history": []
  },
  "54348": {
@@ -5457,12 +5465,36 @@
   "path": "liga/berlin/mini-u9-anfaenger/",
   "history": []
  },
+ "55620": {
+  "path": "liga/berlin/mu14-oberliga-1/",
+  "history": []
+ },
+ "55621": {
+  "path": "liga/berlin/wu14-oberliga-1/",
+  "history": []
+ },
  "55624": {
   "path": "liga/berlin/herren-ue40-berliner-meisterschaft/",
   "history": []
  },
  "55625": {
   "path": "liga/berlin/herren-ue35-berliner-meisterschaft/",
+  "history": []
+ },
+ "55636": {
+  "path": "liga/berlin/mu16-oberliga-2/",
+  "history": []
+ },
+ "55637": {
+  "path": "liga/berlin/mu14-oberliga-2-a/",
+  "history": []
+ },
+ "55638": {
+  "path": "liga/berlin/mu14-oberliga-2-b/",
+  "history": []
+ },
+ "55639": {
+  "path": "liga/berlin/wu14-oberliga-2/",
   "history": []
  },
  "55646": {
@@ -7717,6 +7749,34 @@
   "path": "liga/mecklenburg-vorpommern/3-x-3-vereinsmeisterschaft/",
   "history": []
  },
+ "56760": {
+  "path": "liga/berlin/wu16-oberliga-2/",
+  "history": []
+ },
+ "56763": {
+  "path": "liga/berlin/mu18-oberliga-2/",
+  "history": []
+ },
+ "56764": {
+  "path": "liga/berlin/mu20-oberliga-2/",
+  "history": []
+ },
+ "56784": {
+  "path": "liga/berlin/mu16-oberliga-1/",
+  "history": []
+ },
+ "56785": {
+  "path": "liga/berlin/wu16-oberliga-1/",
+  "history": []
+ },
+ "56787": {
+  "path": "liga/berlin/mu18-oberliga-1/",
+  "history": []
+ },
+ "56791": {
+  "path": "liga/berlin/mu20-oberliga-1/",
+  "history": []
+ },
  "56795": {
   "path": "liga/nordrhein-westfalen/2-kreisliga-herren-aufstiegsrunde/",
   "history": []
@@ -7810,11 +7870,21 @@
   "history": []
  },
  "56822": {
-  "path": "liga/baden-wuerttemberg/u13-pokal/",
-  "history": []
+  "path": "liga/baden-wuerttemberg/u13-pokal-bezirk-iii-iv/",
+  "history": [
+   "liga/baden-wuerttemberg/u13-pokal/"
+  ]
  },
  "56823": {
   "path": "liga/sachsen/landesverbandsturnier-2013-weiblich/",
+  "history": []
+ },
+ "56824": {
+  "path": "liga/baden-wuerttemberg/u13-pokal-bezirk-ii/",
+  "history": []
+ },
+ "56825": {
+  "path": "liga/baden-wuerttemberg/u13-pokal-bezirk-i/",
   "history": []
  }
 }

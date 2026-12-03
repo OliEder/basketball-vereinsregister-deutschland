@@ -2539,6 +2539,10 @@
   "path": "halle/sachsen/zittau/sh-ottokarplatz/",
   "history": []
  },
+ "100483": {
+  "path": "halle/bundesweit/giessen/doppelturnhalle-liebigschule/",
+  "history": []
+ },
  "100485": {
   "path": "halle/hessen/giessen/turnhalle-b-der-herderschule/",
   "history": []
@@ -12359,6 +12363,14 @@
  },
  "109563": {
   "path": "halle/baden-wuerttemberg/heidelberg/sporthalle-geschwister-scholl-schule/",
+  "history": []
+ },
+ "109564": {
+  "path": "halle/weitere/freren/dreifeldhalle/",
+  "history": []
+ },
+ "109567": {
+  "path": "halle/hessen/wetzlar/sporthalle-goethe-schule/",
   "history": []
  }
 }
