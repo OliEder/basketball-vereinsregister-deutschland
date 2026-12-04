@@ -921,6 +921,14 @@
   "path": "liga/hamburg/damen-pokal/",
   "history": []
  },
+ "53476": {
+  "path": "liga/hamburg/qualis-hsen3/",
+  "history": []
+ },
+ "53478": {
+  "path": "liga/hamburg/qualis-hsen2/",
+  "history": []
+ },
  "53479": {
   "path": "liga/hamburg/herren-stadtliga-ost/",
   "history": []
@@ -5475,6 +5483,14 @@
   "path": "liga/berlin/wu14-oberliga-1/",
   "history": []
  },
+ "55622": {
+  "path": "liga/berlin/mu12-oberliga-1a/",
+  "history": []
+ },
+ "55623": {
+  "path": "liga/berlin/mu12-oberliga-2/",
+  "history": []
+ },
  "55624": {
   "path": "liga/berlin/herren-ue40-berliner-meisterschaft/",
   "history": []
@@ -5705,6 +5721,10 @@
  },
  "55775": {
   "path": "liga/nordrhein-westfalen/testspiele-u12/",
+  "history": []
+ },
+ "55776": {
+  "path": "liga/nordrhein-westfalen/testspiele-u10o/",
   "history": []
  },
  "55802": {
@@ -7887,6 +7907,62 @@
  },
  "56825": {
   "path": "liga/baden-wuerttemberg/u13-pokal-bezirk-i/",
+  "history": []
+ },
+ "56826": {
+  "path": "liga/berlin/mu12-oberliga-1b/",
+  "history": []
+ },
+ "56827": {
+  "path": "liga/berlin/wu12-oberliga-rueckrunde/",
+  "history": []
+ },
+ "56828": {
+  "path": "liga/berlin/wu12-bezirksliga-a-rueckrunde/",
+  "history": []
+ },
+ "56829": {
+  "path": "liga/berlin/mini-u11-fortgeschrittene-1-rueckrunde/",
+  "history": []
+ },
+ "56830": {
+  "path": "liga/berlin/mini-u11-fortgeschrittene-3-rueckrunde/",
+  "history": []
+ },
+ "56831": {
+  "path": "liga/berlin/mini-u11-anfaenger-2-rueckrunde/",
+  "history": []
+ },
+ "56832": {
+  "path": "liga/berlin/mini-wu11-fortgeschrittene-rueckrunde/",
+  "history": []
+ },
+ "56833": {
+  "path": "liga/berlin/mini-wu11-anfaenger-rueckrunde/",
+  "history": []
+ },
+ "56835": {
+  "path": "liga/berlin/mini-u10-fortgeschrittene-2-rueckrunde/",
+  "history": []
+ },
+ "56836": {
+  "path": "liga/berlin/mini-wu10-fortgeschrittene-rueckrunde/",
+  "history": []
+ },
+ "56837": {
+  "path": "liga/berlin/mini-wu10-anfaenger-rueckrunde/",
+  "history": []
+ },
+ "56838": {
+  "path": "liga/berlin/mini-u9-fortgeschrittene-rueckrunde/",
+  "history": []
+ },
+ "56839": {
+  "path": "liga/berlin/mini-u8-fortgeschrittene-rueckrunde/",
+  "history": []
+ },
+ "56840": {
+  "path": "liga/berlin/mini-u8-anfaenger-rueckrunde/",
   "history": []
  }
 }
