@@ -828,8 +828,10 @@
   "history": []
  },
  "53306": {
-  "path": "liga/sachsen-anhalt/bvsa-ligapokal-damen/",
-  "history": []
+  "path": "liga/sachsen-anhalt/bvsa-landespokal-der-frauen/",
+  "history": [
+   "liga/sachsen-anhalt/bvsa-ligapokal-damen/"
+  ]
  },
  "53316": {
   "path": "liga/regionalliga-suedwest/regionalliga-baden-wuerttemberg-maenner/",
