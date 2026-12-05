@@ -1959,6 +1959,10 @@
   "path": "halle/baden-wuerttemberg/vaihingen-enz/sporthalle-stromberg-gymnasium/",
   "history": []
  },
+ "100029": {
+  "path": "halle/baden-wuerttemberg/marbach/stadionhalle/",
+  "history": []
+ },
  "100034": {
   "path": "halle/rheinland-pfalz/wittlich/clara-viebig-realschule-plus/",
   "history": []
@@ -4295,6 +4299,10 @@
  },
  "102582": {
   "path": "halle/nordrhein-westfalen/meinerzhagen/schulsporthalle-zum-rothenstein/",
+  "history": []
+ },
+ "102584": {
+  "path": "halle/nordrhein-westfalen/grevenbroich/sporthalle-pascal-gymnasium/",
   "history": []
  },
  "102585": {
@@ -10113,6 +10121,10 @@
   "path": "halle/nordrhein-westfalen/koeln/emanuel-grundschule-koeln/",
   "history": []
  },
+ "108649": {
+  "path": "halle/nordrhein-westfalen/duesseldorf-am-scharfenstein/sh-gs-fleher-strasse/",
+  "history": []
+ },
  "108650": {
   "path": "halle/rheinland-pfalz/zweibruecken/ignaz-roth-halle/",
   "history": []
@@ -10958,8 +10970,10 @@
   "history": []
  },
  "109018": {
-  "path": "halle/weitere/koeln/wasseramseldome-sporthalle-querfeld-mitte/",
-  "history": []
+  "path": "halle/nordrhein-westfalen/koeln/wasseramseldome-sporthalle-querfeld-mitte/",
+  "history": [
+   "halle/weitere/koeln/wasseramseldome-sporthalle-querfeld-mitte/"
+  ]
  },
  "109019": {
   "path": "halle/bayern/markt-schwaben/grundschule-h2/",
@@ -12307,6 +12321,10 @@
  },
  "109534": {
   "path": "halle/baden-wuerttemberg/friedrichshafen/sporthalle-fischbach/",
+  "history": []
+ },
+ "109536": {
+  "path": "halle/nordrhein-westfalen/koeln/3-fach-sh-der-gesamtschule-ossendorf-hauptfeld/",
   "history": []
  },
  "109540": {
