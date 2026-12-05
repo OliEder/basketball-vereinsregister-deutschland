@@ -423,6 +423,14 @@
   "path": "liga/deutscher-rollstuhlbasketball/rollstuhl-basketball-deutschland-pokal-viertelfinale/",
   "history": []
  },
+ "52983": {
+  "path": "liga/regionalliga-suedost/rld-relegation/",
+  "history": []
+ },
+ "53007": {
+  "path": "liga/regionalliga-suedost/1rlh-relegation/",
+  "history": []
+ },
  "53030": {
   "path": "liga/baden-wuerttemberg/bbw2-bezirkspokal-maenner-ue35/",
   "history": []
@@ -7805,6 +7813,10 @@
  },
  "56796": {
   "path": "liga/nordrhein-westfalen/2-kreisliga-herren-platzierungsrunde/",
+  "history": []
+ },
+ "56797": {
+  "path": "liga/saarland/bv-saar-pokal-mixed-u-10-2026-2027/",
   "history": []
  },
  "56798": {
