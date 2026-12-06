@@ -4837,6 +4837,10 @@
   "path": "halle/nordrhein-westfalen/schloss-holte/sporthalle-gymnasium/",
   "history": []
  },
+ "102903": {
+  "path": "halle/nordrhein-westfalen/kamp-lintfort/glueckaufhalle-i-feld-2/",
+  "history": []
+ },
  "102905": {
   "path": "halle/nordrhein-westfalen/wuerselen/turnhalle-am-wisselsbach/",
   "history": []
@@ -12401,6 +12405,10 @@
  },
  "109570": {
   "path": "halle/bayern/graefelfing/dreifeldsporthalle/",
+  "history": []
+ },
+ "109571": {
+  "path": "halle/hessen/aschaffenburg/sporthalle-dalberg-gymnasium/",
   "history": []
  }
 }
