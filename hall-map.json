@@ -4405,6 +4405,10 @@
   "path": "halle/nordrhein-westfalen/erkrath/sh-des-gymnasiums/",
   "history": []
  },
+ "102639": {
+  "path": "halle/nordrhein-westfalen/kaarst/sporthalle-albert-einstein-gymnasium/",
+  "history": []
+ },
  "102640": {
   "path": "halle/nordrhein-westfalen/dormagen/sporthalle-leibniz-gymnasium/",
   "history": []
@@ -5477,6 +5481,10 @@
  },
  "105280": {
   "path": "halle/bayern/bad-reichenhall/karlsgymnasium/",
+  "history": []
+ },
+ "105283": {
+  "path": "halle/baden-wuerttemberg/leimen/sportparkhalle-leimen/",
   "history": []
  },
  "105285": {
