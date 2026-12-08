@@ -11092,8 +11092,10 @@
   "history": []
  },
  "109057": {
-  "path": "halle/bundesweit/muenchen/sap-garden/",
-  "history": []
+  "path": "halle/weitere/muenchen/sap-garden/",
+  "history": [
+   "halle/bundesweit/muenchen/sap-garden/"
+  ]
  },
  "109060": {
   "path": "halle/nordrhein-westfalen/duesseldorf/neue-3-fach-halle-am-comenius-gymnasium-feld-mitte/",
