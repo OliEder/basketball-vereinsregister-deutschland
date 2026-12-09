@@ -4341,6 +4341,10 @@
   "path": "halle/nordrhein-westfalen/bad-muenstereifel/heinz-gerlach-mehrzweckhalle/",
   "history": []
  },
+ "102602": {
+  "path": "halle/nordrhein-westfalen/duesseldorf/sporthalle-rueckert-gymnasium/",
+  "history": []
+ },
  "102603": {
   "path": "halle/nordrhein-westfalen/nottuln/hummelbachhalle/",
   "history": []
@@ -12419,6 +12423,10 @@
  },
  "109571": {
   "path": "halle/hessen/aschaffenburg/sporthalle-dalberg-gymnasium/",
+  "history": []
+ },
+ "109572": {
+  "path": "halle/sachsen/chemnitz/fuu-seumestrasse/",
   "history": []
  }
 }

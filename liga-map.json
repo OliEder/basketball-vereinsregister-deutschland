@@ -7795,6 +7795,46 @@
   "path": "liga/berlin/mu20-oberliga-2/",
   "history": []
  },
+ "56767": {
+  "path": "liga/schleswig-holstein/m18-oberliga/",
+  "history": []
+ },
+ "56768": {
+  "path": "liga/schleswig-holstein/m18-landesliga-a/",
+  "history": []
+ },
+ "56769": {
+  "path": "liga/schleswig-holstein/m18-landesliga-b/",
+  "history": []
+ },
+ "56770": {
+  "path": "liga/schleswig-holstein/m16-oberliga/",
+  "history": []
+ },
+ "56771": {
+  "path": "liga/schleswig-holstein/m16-landesliga-a/",
+  "history": []
+ },
+ "56772": {
+  "path": "liga/schleswig-holstein/m16-landesliga-b/",
+  "history": []
+ },
+ "56773": {
+  "path": "liga/schleswig-holstein/m14-oberliga/",
+  "history": []
+ },
+ "56774": {
+  "path": "liga/schleswig-holstein/m14-landeslga/",
+  "history": []
+ },
+ "56775": {
+  "path": "liga/schleswig-holstein/m12-oberliga/",
+  "history": []
+ },
+ "56778": {
+  "path": "liga/schleswig-holstein/m12-landesliga/",
+  "history": []
+ },
  "56784": {
   "path": "liga/berlin/mu16-oberliga-1/",
   "history": []
@@ -7979,6 +8019,18 @@
  },
  "56840": {
   "path": "liga/berlin/mini-u8-anfaenger-rueckrunde/",
+  "history": []
+ },
+ "56841": {
+  "path": "liga/saarland/mixed-u-12-landesliga-endrunde/",
+  "history": []
+ },
+ "56842": {
+  "path": "liga/saarland/mixed-u-12-bezirksliga-endrunde/",
+  "history": []
+ },
+ "56843": {
+  "path": "liga/saarland/mixed-u-12-kreisliga-endrunde/",
   "history": []
  }
 }
