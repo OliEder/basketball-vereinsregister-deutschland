@@ -7824,8 +7824,10 @@
   "history": []
  },
  "56774": {
-  "path": "liga/schleswig-holstein/m14-landeslga/",
-  "history": []
+  "path": "liga/schleswig-holstein/m14-landesliga/",
+  "history": [
+   "liga/schleswig-holstein/m14-landeslga/"
+  ]
  },
  "56775": {
   "path": "liga/schleswig-holstein/m12-oberliga/",
@@ -8034,12 +8036,16 @@
   "history": []
  },
  "56847": {
-  "path": "liga/saarland/mixed-u14-landesliga-endrunde/",
-  "history": []
+  "path": "liga/saarland/mixed-u-14-landesliga-endrunde/",
+  "history": [
+   "liga/saarland/mixed-u14-landesliga-endrunde/"
+  ]
  },
  "56848": {
-  "path": "liga/saarland/mixed-u14-bezirksliga-endrunde/",
-  "history": []
+  "path": "liga/saarland/mixed-u-14-bezirksliga-endrunde/",
+  "history": [
+   "liga/saarland/mixed-u14-bezirksliga-endrunde/"
+  ]
  },
  "56849": {
   "path": "liga/saarland/mixed-u14-kreisliga-endrunde/",
