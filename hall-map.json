@@ -1675,6 +1675,10 @@
   "path": "halle/rheinland-pfalz/neustadt-wied/staatliches-wiedtal-gymnasium/",
   "history": []
  },
+ "8059": {
+  "path": "halle/rheinland-pfalz/neustadt-wied/buergerhaus-neustadt-wied/",
+  "history": []
+ },
  "8061": {
   "path": "halle/rheinland-pfalz/ruebenach/franz-mohrs-halle/",
   "history": []
@@ -8759,6 +8763,10 @@
   "path": "halle/brandenburg/bernau-bei-berlin/bernau-zepernicker-chaussee/",
   "history": []
  },
+ "107776": {
+  "path": "halle/berlin/berlin/berolinastrasse/",
+  "history": []
+ },
  "107778": {
   "path": "halle/berlin/berlin/bluecherstrasse-rechts/",
   "history": []
@@ -11017,6 +11025,10 @@
  },
  "109025": {
   "path": "halle/nordrhein-westfalen/datteln/sporthalle-comenius-gymnasium/",
+  "history": []
+ },
+ "109027": {
+  "path": "halle/nordrhein-westfalen/recklinghausen/sh-kuniberg-drittelfeld/",
   "history": []
  },
  "109028": {

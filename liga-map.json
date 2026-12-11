@@ -2049,6 +2049,14 @@
   "path": "liga/baden-wuerttemberg/bbw3-u12m-bezirkspokal/",
   "history": []
  },
+ "53912": {
+  "path": "liga/baden-wuerttemberg/bbw3-u10w-sommerliga/",
+  "history": []
+ },
+ "53913": {
+  "path": "liga/baden-wuerttemberg/bbw3-u8-sommerliga/",
+  "history": []
+ },
  "53914": {
   "path": "liga/baden-wuerttemberg/bbw3-bezirksliga-1-maenner/",
   "history": []
@@ -2149,6 +2157,26 @@
   "path": "liga/baden-wuerttemberg/bbw3-u10-gruppe-e-winterliga/",
   "history": []
  },
+ "53976": {
+  "path": "liga/baden-wuerttemberg/bbw3-u10-gruppe-a-sommerliga/",
+  "history": []
+ },
+ "53978": {
+  "path": "liga/baden-wuerttemberg/bbw3-u10-gruppe-b-sommerliga/",
+  "history": []
+ },
+ "53981": {
+  "path": "liga/baden-wuerttemberg/bbw3-u10-gruppe-c-sommerliga/",
+  "history": []
+ },
+ "53983": {
+  "path": "liga/baden-wuerttemberg/bbw3-u10-gruppe-d-sommerliga/",
+  "history": []
+ },
+ "53985": {
+  "path": "liga/baden-wuerttemberg/bbw3-u10-gruppe-e-sommerliga/",
+  "history": []
+ },
  "53987": {
   "path": "liga/baden-wuerttemberg/bbw3-kreisliga-b-1-maenner/",
   "history": []
@@ -2183,6 +2211,10 @@
  },
  "54049": {
   "path": "liga/baden-wuerttemberg/bbw3-u10-gruppe-g-winterliga/",
+  "history": []
+ },
+ "54059": {
+  "path": "liga/baden-wuerttemberg/bbw3-u10-gruppe-f-sommerliga/",
   "history": []
  },
  "54099": {
@@ -3603,6 +3635,10 @@
  },
  "54780": {
   "path": "liga/bremen/regionsliga-sued-mu16/",
+  "history": []
+ },
+ "54786": {
+  "path": "liga/bayern/bezirksliga-ue50-maennlich/",
   "history": []
  },
  "54791": {
@@ -6921,6 +6957,14 @@
  },
  "56451": {
   "path": "liga/bayern/opf-bezirkspokal-herren-26-27/",
+  "history": []
+ },
+ "56452": {
+  "path": "liga/baden-wuerttemberg/bbw3-u10-gruppe-g-sommerliga/",
+  "history": []
+ },
+ "56454": {
+  "path": "liga/baden-wuerttemberg/bbw3-u10-gruppe-h-sommerliga/",
   "history": []
  },
  "56455": {
