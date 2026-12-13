@@ -4493,6 +4493,10 @@
   "path": "halle/nordrhein-westfalen/eschweiler/eichendorff-halle/",
   "history": []
  },
+ "102687": {
+  "path": "halle/nordrhein-westfalen/menden/sh-gelber-morgen/",
+  "history": []
+ },
  "102690": {
   "path": "halle/nordrhein-westfalen/dortmund/sporthalle-schulzentrum-nette/",
   "history": []
@@ -10053,6 +10057,10 @@
  },
  "108583": {
   "path": "halle/baden-wuerttemberg/goeppingen/freihofhalle/",
+  "history": []
+ },
+ "108587": {
+  "path": "halle/bayern/neustadt-a-d-waldnaab/lobkowitz-realschule/",
   "history": []
  },
  "108593": {

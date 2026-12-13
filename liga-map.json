@@ -2349,6 +2349,18 @@
   "path": "liga/niedersachsen/landesliga-maennlich-u16-sued/",
   "history": []
  },
+ "54153": {
+  "path": "liga/bremen/landesliga-high-weiblich-u16/",
+  "history": []
+ },
+ "54158": {
+  "path": "liga/bremen/landesliga-high-weiblich-u14/",
+  "history": []
+ },
+ "54159": {
+  "path": "liga/bremen/landesliga-basic-weiblich-u14/",
+  "history": []
+ },
  "54160": {
   "path": "liga/bremen/landesliga-u12-west/",
   "history": []
@@ -8093,6 +8105,10 @@
  },
  "56849": {
   "path": "liga/saarland/mixed-u14-kreisliga-endrunde/",
+  "history": []
+ },
+ "56855": {
+  "path": "liga/bremen/landesliga-basic-weiblich-u16/",
   "history": []
  }
 }
