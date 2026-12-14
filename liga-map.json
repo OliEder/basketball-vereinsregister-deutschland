@@ -7851,6 +7851,14 @@
   "path": "liga/berlin/mu20-oberliga-2/",
   "history": []
  },
+ "56765": {
+  "path": "liga/rheinland-pfalz/lld-rhh-pf-hauptrunde-1/",
+  "history": []
+ },
+ "56766": {
+  "path": "liga/rheinland-pfalz/lld-rhh-pf-hauptrunde-2/",
+  "history": []
+ },
  "56767": {
   "path": "liga/schleswig-holstein/m18-oberliga/",
   "history": []
@@ -8109,6 +8117,14 @@
  },
  "56855": {
   "path": "liga/bremen/landesliga-basic-weiblich-u16/",
+  "history": []
+ },
+ "56859": {
+  "path": "liga/bayern/winter-bat-sued-2026/",
+  "history": []
+ },
+ "56860": {
+  "path": "liga/bayern/bat-neumarkt-19-12-2026/",
   "history": []
  }
 }
