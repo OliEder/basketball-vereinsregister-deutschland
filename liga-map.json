@@ -5114,8 +5114,10 @@
   "history": []
  },
  "55438": {
-  "path": "liga/bundesligen/kreisliga-u18m-suedost-so-kl18m-2026-27/",
-  "history": []
+  "path": "liga/bayern/kreisliga-u18m-suedost-so-kl18m-2026-27/",
+  "history": [
+   "liga/bundesligen/kreisliga-u18m-suedost-so-kl18m-2026-27/"
+  ]
  },
  "55439": {
   "path": "liga/nordrhein-westfalen/kreisliga-paderborn/",
@@ -6967,10 +6969,6 @@
   "path": "liga/niedersachsen/testspiele-jugend-56449/",
   "history": []
  },
- "56450": {
-  "path": "liga/bayern/opf-bezirkspokal-damen-26-27/",
-  "history": []
- },
  "56451": {
   "path": "liga/bayern/opf-bezirkspokal-herren-26-27/",
   "history": []
@@ -7032,8 +7030,10 @@
   "history": []
  },
  "56470": {
-  "path": "liga/bundesligen/bbw1-landesliga-u16w/",
-  "history": []
+  "path": "liga/baden-wuerttemberg/bbw1-landesliga-u16w/",
+  "history": [
+   "liga/bundesligen/bbw1-landesliga-u16w/"
+  ]
  },
  "56472": {
   "path": "liga/nordrhein-westfalen/kl-dortmund-u-10-o/",
@@ -7654,8 +7654,10 @@
   "history": []
  },
  "56700": {
-  "path": "liga/bundesligen/opf-bezirkspokal-damen-26-27/",
-  "history": []
+  "path": "liga/bayern/opf-bezirkspokal-damen-26-27/",
+  "history": [
+   "liga/bundesligen/opf-bezirkspokal-damen-26-27/"
+  ]
  },
  "56701": {
   "path": "liga/bayern/bm-ue40-herren-endrunde/",
@@ -8137,6 +8139,14 @@
  },
  "56869": {
   "path": "liga/hamburg/jugend-w12-d/",
+  "history": []
+ },
+ "56870": {
+  "path": "liga/hamburg/jugend-m08b/",
+  "history": []
+ },
+ "56871": {
+  "path": "liga/hamburg/jugend-m10d/",
   "history": []
  }
 }
