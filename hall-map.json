@@ -44,8 +44,10 @@
   "history": []
  },
  "31": {
-  "path": "halle/sachsen/zwickau/bsz-technik-zwickau/",
-  "history": []
+  "path": "halle/weitere/zwickau/bsz-technik-zwickau/",
+  "history": [
+   "halle/sachsen/zwickau/bsz-technik-zwickau/"
+  ]
  },
  "33": {
   "path": "halle/sachsen/plauen/kurt-helbig-sporthalle/",
@@ -2739,6 +2741,10 @@
   "path": "halle/baden-wuerttemberg/stuttgart/turn-und-versammlungshalle-albschule/",
   "history": []
  },
+ "100637": {
+  "path": "halle/baden-wuerttemberg/stuttgart/rembrandthalle/",
+  "history": []
+ },
  "100639": {
   "path": "halle/baden-wuerttemberg/stuttgart/geschw-scholl-gymnasium/",
   "history": []
@@ -3356,8 +3362,10 @@
   "history": []
  },
  "102064": {
-  "path": "halle/nordrhein-westfalen/wuerselen/sporthalle-wuerselen/",
-  "history": []
+  "path": "halle/weitere/wuerselen/sporthalle-wuerselen/",
+  "history": [
+   "halle/nordrhein-westfalen/wuerselen/sporthalle-wuerselen/"
+  ]
  },
  "102066": {
   "path": "halle/nordrhein-westfalen/herne/sh-flottmannstrasse/",
@@ -4235,6 +4243,10 @@
  },
  "102532": {
   "path": "halle/nordrhein-westfalen/dortmund/sportzentrum-renninghausen/",
+  "history": []
+ },
+ "102533": {
+  "path": "halle/nordrhein-westfalen/lindlar/vossbrucherhalle/",
   "history": []
  },
  "102537": {
@@ -6366,8 +6378,10 @@
   "history": []
  },
  "105989": {
-  "path": "halle/bundesweit/bremerhaven/eisbaeren-trainingscentrum/",
-  "history": []
+  "path": "halle/bremen/bremerhaven/eisbaeren-trainingscentrum/",
+  "history": [
+   "halle/bundesweit/bremerhaven/eisbaeren-trainingscentrum/"
+  ]
  },
  "105997": {
   "path": "halle/bayern/kulmbach/markgraf-georg-friedrich-gymnasium/",
@@ -7779,6 +7793,10 @@
  },
  "107067": {
   "path": "halle/niedersachsen/zetel/sporthalle-igs-friesland-sued/",
+  "history": []
+ },
+ "107068": {
+  "path": "halle/niedersachsen/barsinghausen/gymnasium-spalterhals-halle-2/",
   "history": []
  },
  "107070": {
@@ -11970,9 +11988,10 @@
   "history": []
  },
  "109405": {
-  "path": "halle/bayern/margetshoechheim/sprintis-sportpark/",
+  "path": "halle/bundesweit/margetshoechheim/sprintis-sportpark/",
   "history": [
-   "halle/bayern/margetshoechheim/sprintis-sportpark-sportinghouse/"
+   "halle/bayern/margetshoechheim/sprintis-sportpark-sportinghouse/",
+   "halle/bayern/margetshoechheim/sprintis-sportpark/"
   ]
  },
  "109407": {
@@ -12032,8 +12051,10 @@
   "history": []
  },
  "109429": {
-  "path": "halle/nordrhein-westfalen/leverkusen/sporthalle-bahnstadt/",
-  "history": []
+  "path": "halle/bundesweit/leverkusen/sporthalle-bahnstadt/",
+  "history": [
+   "halle/nordrhein-westfalen/leverkusen/sporthalle-bahnstadt/"
+  ]
  },
  "109430": {
   "path": "halle/niedersachsen/rastede/grundschule-hahn-lehmden/",
@@ -12365,6 +12386,10 @@
   "path": "halle/baden-wuerttemberg/herrenberg/ammertalhalle/",
   "history": []
  },
+ "109529": {
+  "path": "halle/nordrhein-westfalen/muenster/sporthalle-der-gesamtschule-muenster-mitte/",
+  "history": []
+ },
  "109530": {
   "path": "halle/hessen/bad-vilbel/sporthalle-quellenschule/",
   "history": []
@@ -12447,6 +12472,10 @@
  },
  "109560": {
   "path": "halle/hessen/darmstadt/ludwigshoeh-halle/",
+  "history": []
+ },
+ "109562": {
+  "path": "halle/saarland/saarlouis/sporthalle-in-den-fliesen/",
   "history": []
  },
  "109563": {
