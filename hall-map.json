@@ -6091,6 +6091,10 @@
   "path": "halle/bundesweit/saarlouis/sporthalle-am-stadtgarten/",
   "history": []
  },
+ "105732": {
+  "path": "halle/berlin/berlin/wiesenstrasse-105732/",
+  "history": []
+ },
  "105735": {
   "path": "halle/niedersachsen/stadthagen/sporthalle-schachtstrasse/",
   "history": []
@@ -9769,6 +9773,10 @@
  },
  "108429": {
   "path": "halle/nordrhein-westfalen/koeln/sporthalle-feld-3-hildegard-von-bingen-gymnasium/",
+  "history": []
+ },
+ "108434": {
+  "path": "halle/hamburg/hamburg/halle-spieringstrasse/",
   "history": []
  },
  "108435": {
