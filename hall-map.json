@@ -486,8 +486,10 @@
   "history": []
  },
  "552": {
-  "path": "halle/thueringen/ammern-bei-muehlhausen/unstruthalle/",
-  "history": []
+  "path": "halle/thueringen/unstruttal-ammern/regelschule-unstruttal-ammern/",
+  "history": [
+   "halle/thueringen/ammern-bei-muehlhausen/unstruthalle/"
+  ]
  },
  "560": {
   "path": "halle/thueringen/meiningen/drachenberghalle/",
@@ -703,6 +705,10 @@
  },
  "1111": {
   "path": "halle/baden-wuerttemberg/linkenheim-hochstetten/realschulsporthalle/",
+  "history": []
+ },
+ "1114": {
+  "path": "halle/baden-wuerttemberg/loerrach/sporthalle-am-rosenfels/",
   "history": []
  },
  "1119": {
@@ -7479,6 +7485,10 @@
   "path": "halle/bundesweit/vechta/rasta-gym/",
   "history": []
  },
+ "106864": {
+  "path": "halle/bundesweit/halle-saale/swh-arena-106864/",
+  "history": []
+ },
  "106866": {
   "path": "halle/bayern/pfaffenhofen/sporthalle-mittelschule/",
   "history": []
@@ -7641,6 +7651,10 @@
  },
  "106968": {
   "path": "halle/sachsen/leipzig/sh-kurt-masur-schule/",
+  "history": []
+ },
+ "106977": {
+  "path": "halle/hamburg/seevetal/sportarena-hittfeld/",
   "history": []
  },
  "106985": {
@@ -10749,6 +10763,10 @@
   "path": "halle/hessen/taunusstein-hahn/igs-obere-aar-grosse-halle/",
   "history": []
  },
+ "108904": {
+  "path": "halle/brandenburg/potsdam/potsdam-fritz-von-der-lancken-strasse/",
+  "history": []
+ },
  "108905": {
   "path": "halle/brandenburg/potsdam/potsdam-gagarinstrasse/",
   "history": []
@@ -11389,10 +11407,6 @@
  },
  "109177": {
   "path": "halle/nordrhein-westfalen/beckum/sh-des-kopernikus-gymnasiums/",
-  "history": []
- },
- "109178": {
-  "path": "halle/brandenburg/potsdam/potsdam-fritz-von-der-lancken-strasse/",
   "history": []
  },
  "109179": {
@@ -12444,6 +12458,10 @@
  },
  "109551": {
   "path": "halle/nordrhein-westfalen/wesseling/sporthalle-der-johannes-gutenberg-schule/",
+  "history": []
+ },
+ "109552": {
+  "path": "halle/rheinland-pfalz/bitburg/edith-stein-sporthalle/",
   "history": []
  },
  "109554": {
