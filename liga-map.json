@@ -2545,6 +2545,10 @@
   "path": "liga/niedersachsen/u9-nbv-minicup-finalrunden/",
   "history": []
  },
+ "54297": {
+  "path": "liga/bremen/regionskaderturnier/",
+  "history": []
+ },
  "54303": {
   "path": "liga/bayern/bayernliga-u16-maennlich-nord/",
   "history": []
@@ -8127,6 +8131,18 @@
  },
  "56855": {
   "path": "liga/bremen/landesliga-basic-weiblich-u16/",
+  "history": []
+ },
+ "56856": {
+  "path": "liga/baden-wuerttemberg/bbw2-kreispokal-maenner-winterserie/",
+  "history": []
+ },
+ "56857": {
+  "path": "liga/baden-wuerttemberg/bbw2-bezirkspokal-maenner-winterserie/",
+  "history": []
+ },
+ "56858": {
+  "path": "liga/baden-wuerttemberg/bbw2-bezirkspokal-frauen-winterserie/",
   "history": []
  },
  "56859": {

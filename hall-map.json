@@ -1081,6 +1081,10 @@
   "path": "halle/bayern/rattelsdorf/abtenberghalle/",
   "history": []
  },
+ "2126": {
+  "path": "halle/bayern/rattelsdorf/schulturnhalle-rattelsdorf/",
+  "history": []
+ },
  "2128": {
   "path": "halle/bayern/regnitzlosau/vs-regnitzlosau/",
   "history": []
@@ -4303,6 +4307,10 @@
   "path": "halle/nordrhein-westfalen/dortmund/turnhalle-regenbogen-grundschule/",
   "history": []
  },
+ "102573": {
+  "path": "halle/nordrhein-westfalen/sprockhoevel/sh-hasslinghausen/",
+  "history": []
+ },
  "102574": {
   "path": "halle/nordrhein-westfalen/delbrueck/3-fach-sporthalle/",
   "history": []
@@ -6279,6 +6287,10 @@
   "path": "halle/bayern/gars/hauptschule/",
   "history": []
  },
+ "105905": {
+  "path": "halle/nordrhein-westfalen/koeln/mehrzweckhalle-koeln-kolleg/",
+  "history": []
+ },
  "105906": {
   "path": "halle/nordrhein-westfalen/koeln/turnhalle-foerderschule-sprache/",
   "history": []
@@ -7391,6 +7403,10 @@
  },
  "106802": {
   "path": "halle/bayern/garching/zeppelin-sportpark-garching/",
+  "history": []
+ },
+ "106808": {
+  "path": "halle/rheinland-pfalz/koblenz/gymnasium-asterstein-neue-halle/",
   "history": []
  },
  "106809": {
@@ -10011,6 +10027,10 @@
   "path": "halle/niedersachsen/celle/gs-bruchhagen/",
   "history": []
  },
+ "108525": {
+  "path": "halle/baden-wuerttemberg/kehl/sporthalle-einstein-gymnasium/",
+  "history": []
+ },
  "108527": {
   "path": "halle/sachsen-anhalt/braunsbedra/geiseltalhalle-st-barbara/",
   "history": []
@@ -10605,6 +10625,10 @@
  },
  "108839": {
   "path": "halle/nordrhein-westfalen/bonn/sporthalle-alte-michaelschule/",
+  "history": []
+ },
+ "108840": {
+  "path": "halle/sachsen-anhalt/sangerhausen/sporthalle-des-geschwister-scholl-gymnasiums/",
   "history": []
  },
  "108841": {
@@ -12065,9 +12089,9 @@
   "history": []
  },
  "109429": {
-  "path": "halle/bundesweit/leverkusen/sporthalle-bahnstadt/",
+  "path": "halle/nordrhein-westfalen/leverkusen/sporthalle-bahnstadt/",
   "history": [
-   "halle/nordrhein-westfalen/leverkusen/sporthalle-bahnstadt/"
+   "halle/bundesweit/leverkusen/sporthalle-bahnstadt/"
   ]
  },
  "109430": {
