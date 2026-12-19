@@ -6761,6 +6761,10 @@
   "path": "halle/hessen/alsfeld/grosssporthalle/",
   "history": []
  },
+ "106302": {
+  "path": "halle/bayern/coburg/huk-arena/",
+  "history": []
+ },
  "106303": {
   "path": "halle/nordrhein-westfalen/schloss-holte/sporthalle-realschule/",
   "history": []
@@ -8787,6 +8791,10 @@
   "path": "halle/bundesweit/admannshagen-bargeshagen/trainingszentrum-bargeshagen/",
   "history": []
  },
+ "107742": {
+  "path": "halle/niedersachsen/braunschweig/sporthalle-alte-waage/",
+  "history": []
+ },
  "107747": {
   "path": "halle/hessen/offenbach/mathildenschule/",
   "history": []
@@ -9057,6 +9065,10 @@
  },
  "108005": {
   "path": "halle/berlin/berlin/teltower-damm-alt/",
+  "history": []
+ },
+ "108006": {
+  "path": "halle/berlin/berlin/teltower-damm-neu-d-teil/",
   "history": []
  },
  "108010": {
@@ -12480,6 +12492,10 @@
   "path": "halle/nordrhein-westfalen/duesseldorf/sh-goethe-gymnasium/",
   "history": []
  },
+ "109550": {
+  "path": "halle/hamburg/hamburg/stadtteilschule-richard-linde-weg/",
+  "history": []
+ },
  "109551": {
   "path": "halle/nordrhein-westfalen/wesseling/sporthalle-der-johannes-gutenberg-schule/",
   "history": []
@@ -12528,8 +12544,16 @@
   "path": "halle/weitere/freren/dreifeldhalle/",
   "history": []
  },
+ "109566": {
+  "path": "halle/niedersachsen/northeim/schuhwallhalle/",
+  "history": []
+ },
  "109567": {
   "path": "halle/hessen/wetzlar/sporthalle-goethe-schule/",
+  "history": []
+ },
+ "109568": {
+  "path": "halle/baden-wuerttemberg/mannheim/integrierte-gesamtschule-mannheim-igmh/",
   "history": []
  },
  "109570": {
