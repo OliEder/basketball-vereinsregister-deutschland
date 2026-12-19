@@ -5271,6 +5271,10 @@
   "path": "halle/nordrhein-westfalen/beverungen/hauptschulhalle-beverungen/",
   "history": []
  },
+ "103313": {
+  "path": "halle/nordrhein-westfalen/duesseldorf/turnhalle-heinrich-heine-gesamtschule-dependance/",
+  "history": []
+ },
  "103326": {
   "path": "halle/nordrhein-westfalen/kempen/eischendorfer-halle/",
   "history": []
@@ -5441,6 +5445,10 @@
  },
  "105129": {
   "path": "halle/bayern/burghausen/franz-xaver-gruber-mittelschule/",
+  "history": []
+ },
+ "105132": {
+  "path": "halle/bundesweit/weitere/spielort-noch-festzulegen/",
   "history": []
  },
  "105133": {
@@ -8607,6 +8615,10 @@
   "path": "halle/brandenburg/strausberg/hegermuehlen-grundschule/",
   "history": []
  },
+ "107645": {
+  "path": "halle/thueringen/gotha/sporthalle-der-kooperativen-gesamtschule-herzog-ernst/",
+  "history": []
+ },
  "107646": {
   "path": "halle/niedersachsen/norden/conerus-schule-norden/",
   "history": []
@@ -9699,6 +9711,10 @@
   "path": "halle/schleswig-holstein/kaltenkirchen/leibnizhalle-q2/",
   "history": []
  },
+ "108343": {
+  "path": "halle/schleswig-holstein/kaltenkirchen/grundschule-alter-landweg-q1/",
+  "history": []
+ },
  "108344": {
   "path": "halle/schleswig-holstein/kaltenkirchen/grundschule-alter-landweg-q2/",
   "history": []
@@ -10129,6 +10145,10 @@
  },
  "108579": {
   "path": "halle/baden-wuerttemberg/heiligkreuzsteinach/steinachtalhalle-108579/",
+  "history": []
+ },
+ "108581": {
+  "path": "halle/schleswig-holstein/luebeck/thomas-mann-schule/",
   "history": []
  },
  "108582": {
@@ -12038,10 +12058,10 @@
   "history": []
  },
  "109405": {
-  "path": "halle/bundesweit/margetshoechheim/sprintis-sportpark/",
+  "path": "halle/bayern/margetshoechheim/sprintis-sportpark/",
   "history": [
    "halle/bayern/margetshoechheim/sprintis-sportpark-sportinghouse/",
-   "halle/bayern/margetshoechheim/sprintis-sportpark/"
+   "halle/bundesweit/margetshoechheim/sprintis-sportpark/"
   ]
  },
  "109407": {
@@ -12333,8 +12353,10 @@
   "history": []
  },
  "109500": {
-  "path": "halle/berlin/rostock/rostock-an-der-jaegerbaek-6/",
-  "history": []
+  "path": "halle/mecklenburg-vorpommern/rostock/rostock-an-der-jaegerbaek-6/",
+  "history": [
+   "halle/berlin/rostock/rostock-an-der-jaegerbaek-6/"
+  ]
  },
  "109501": {
   "path": "halle/sachsen/marienberg/heinrich-von-trebra-oberschule/",
