@@ -6860,9 +6860,9 @@
   "history": []
  },
  "106357": {
-  "path": "halle/brandenburg/cottbus/lausitzarena/",
+  "path": "halle/bundesweit/cottbus/lausitzarena/",
   "history": [
-   "halle/bundesweit/cottbus/lausitzarena/"
+   "halle/brandenburg/cottbus/lausitzarena/"
   ]
  },
  "106358": {
@@ -7757,6 +7757,10 @@
  },
  "107019": {
   "path": "halle/hessen/massenheim/sport-und-kulturhalle-massenheim/",
+  "history": []
+ },
+ "107020": {
+  "path": "halle/saarland/mainz/theresianum-mainz/",
   "history": []
  },
  "107023": {
@@ -12320,6 +12324,10 @@
  },
  "109483": {
   "path": "halle/nordrhein-westfalen/duesseldorf/sporthalle-redinghovenstrasse-hauptfeld/",
+  "history": []
+ },
+ "109484": {
+  "path": "halle/nordrhein-westfalen/duesseldorf/sporthalle-redinghovenstrasse-querfeld-1/",
   "history": []
  },
  "109485": {

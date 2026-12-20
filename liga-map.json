@@ -11,6 +11,10 @@
   "path": "liga/regionalliga-suedost/regionalliga-damen-hr-sued/",
   "history": []
  },
+ "52499": {
+  "path": "liga/regionalliga-suedost/rlso-meisterschaft-ue40m-gruppe-a/",
+  "history": []
+ },
  "52501": {
   "path": "liga/regionalliga-suedost/rlso-meisterschaft-ue35m/",
   "history": []
@@ -7822,32 +7826,46 @@
   "history": []
  },
  "56749": {
-  "path": "liga/regionalliga-west/1-kreisliga-u16m-dne-w/",
-  "history": []
+  "path": "liga/nordrhein-westfalen/1-kreisliga-u16m-dne-w/",
+  "history": [
+   "liga/regionalliga-west/1-kreisliga-u16m-dne-w/"
+  ]
  },
  "56750": {
-  "path": "liga/regionalliga-west/1-kreisliga-u14o-dne-w/",
-  "history": []
+  "path": "liga/nordrhein-westfalen/1-kreisliga-u14o-dne-w/",
+  "history": [
+   "liga/regionalliga-west/1-kreisliga-u14o-dne-w/"
+  ]
  },
  "56752": {
-  "path": "liga/regionalliga-west/1-kreisliga-u12o-dne/",
-  "history": []
+  "path": "liga/nordrhein-westfalen/1-kreisliga-u12o-dne/",
+  "history": [
+   "liga/regionalliga-west/1-kreisliga-u12o-dne/"
+  ]
  },
  "56753": {
-  "path": "liga/regionalliga-west/2-kreisliga-u12o-dne/",
-  "history": []
+  "path": "liga/nordrhein-westfalen/2-kreisliga-u12o-dne/",
+  "history": [
+   "liga/regionalliga-west/2-kreisliga-u12o-dne/"
+  ]
  },
  "56754": {
-  "path": "liga/regionalliga-west/1-kreisliga-u10o-dne-w/",
-  "history": []
+  "path": "liga/nordrhein-westfalen/1-kreisliga-u10o-dne-w/",
+  "history": [
+   "liga/regionalliga-west/1-kreisliga-u10o-dne-w/"
+  ]
  },
  "56755": {
-  "path": "liga/regionalliga-west/2-kreisliga-u10o-dne/",
-  "history": []
+  "path": "liga/nordrhein-westfalen/2-kreisliga-u10o-dne/",
+  "history": [
+   "liga/regionalliga-west/2-kreisliga-u10o-dne/"
+  ]
  },
  "56756": {
-  "path": "liga/regionalliga-west/2-kreisliga-u14o-dne-w/",
-  "history": []
+  "path": "liga/nordrhein-westfalen/2-kreisliga-u14o-dne-w/",
+  "history": [
+   "liga/regionalliga-west/2-kreisliga-u14o-dne-w/"
+  ]
  },
  "56757": {
   "path": "liga/mecklenburg-vorpommern/3-x-3-vereinsmeisterschaft/",
@@ -8129,6 +8147,14 @@
   "path": "liga/saarland/mixed-u14-kreisliga-endrunde/",
   "history": []
  },
+ "56850": {
+  "path": "liga/rheinland-pfalz/u12-rheinhessen-hauptrunde-1/",
+  "history": []
+ },
+ "56851": {
+  "path": "liga/rheinland-pfalz/u12-rheinhessen-hauptrunde-2/",
+  "history": []
+ },
  "56855": {
   "path": "liga/bremen/landesliga-basic-weiblich-u16/",
   "history": []
@@ -8153,6 +8179,10 @@
   "path": "liga/bayern/bat-neumarkt-19-12-2026/",
   "history": []
  },
+ "56863": {
+  "path": "liga/regionalliga-suedost/rlso-meisterschaft-ue40m-gruppe-b/",
+  "history": []
+ },
  "56864": {
   "path": "liga/regionalliga-suedost/rlso-meisterschaft-ue40-finals/",
   "history": []
@@ -8171,6 +8201,22 @@
  },
  "56874": {
   "path": "liga/hamburg/jugend-m14-c2/",
+  "history": []
+ },
+ "56883": {
+  "path": "liga/regionalliga-west/bestenspiele-ue40-maennlich-zwischenrunde/",
+  "history": []
+ },
+ "56884": {
+  "path": "liga/regionalliga-west/bestenspiele-ue40-maennlich-finale/",
+  "history": []
+ },
+ "56885": {
+  "path": "liga/regionalliga-west/bestenspiele-ue35-weiblich-zwischenrunde/",
+  "history": []
+ },
+ "56886": {
+  "path": "liga/regionalliga-west/bestenspiele-ue35-weiblich-finale/",
   "history": []
  }
 }
