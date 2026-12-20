@@ -362,8 +362,10 @@
   "history": []
  },
  "291": {
-  "path": "halle/niedersachsen/bremerhaven/basketballschule/",
-  "history": []
+  "path": "halle/bremen/bremerhaven/basketballschule-291/",
+  "history": [
+   "halle/niedersachsen/bremerhaven/basketballschule/"
+  ]
  },
  "292": {
   "path": "halle/niedersachsen/oldenburg/alexanderstrasse/",
@@ -11535,6 +11537,10 @@
  },
  "109200": {
   "path": "halle/bundesweit/magdeburg/wolfgang-lakenmacher-halle/",
+  "history": []
+ },
+ "109201": {
+  "path": "halle/sachsen-anhalt/zoerbig/grundschule-zoerbig/",
   "history": []
  },
  "109202": {
