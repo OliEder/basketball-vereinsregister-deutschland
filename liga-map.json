@@ -2554,8 +2554,10 @@
   "history": []
  },
  "54297": {
-  "path": "liga/bremen/regionskaderturnier/",
-  "history": []
+  "path": "liga/niedersachsen/regionskaderturnier/",
+  "history": [
+   "liga/bremen/regionskaderturnier/"
+  ]
  },
  "54303": {
   "path": "liga/bayern/bayernliga-u16-maennlich-nord/",
@@ -8255,12 +8257,40 @@
   "path": "liga/regionalliga-west/bestenspiele-ue35-weiblich-finale/",
   "history": []
  },
+ "56888": {
+  "path": "liga/bayern/west-kreisliga-u14w-finalrunde-we-kl14w-fr-2027/",
+  "history": []
+ },
+ "56889": {
+  "path": "liga/bayern/west-kreisliga-u14w-platzierungsrunde-we-kl14w-pr-2027/",
+  "history": []
+ },
+ "56890": {
+  "path": "liga/bayern/west-kreisklasse-u14w-platzierungsrunde-we-kk14w-pr-2027/",
+  "history": []
+ },
+ "56891": {
+  "path": "liga/bayern/west-kreisliga-u16w-finalrunde-we-kl16w-fr-2027/",
+  "history": []
+ },
+ "56892": {
+  "path": "liga/bayern/west-kreisklasse-u16w-platzierungsrunde-no-we-kk16w-pr-no-20/",
+  "history": []
+ },
+ "56893": {
+  "path": "liga/bayern/west-kreisklasse-u16w-platzierungsrunde-sw-we-kk16w-pr-sw-20/",
+  "history": []
+ },
  "56896": {
   "path": "liga/rheinland-pfalz/a-klasse-koblenz-herren-platzierungsrunde/",
   "history": []
  },
  "56897": {
   "path": "liga/rheinland-pfalz/test/",
+  "history": []
+ },
+ "56898": {
+  "path": "liga/bremen/landesliga-high-u14-maennlich/",
   "history": []
  }
 }
