@@ -207,6 +207,10 @@
   "path": "liga/rheinland-pfalz/a-klasse-trier-herren/",
   "history": []
  },
+ "52849": {
+  "path": "liga/rheinland-pfalz/a-klasse-trier-herren-meisterrunde/",
+  "history": []
+ },
  "52859": {
   "path": "liga/regionalliga-suedwest/2-regionalliga-herren-nord/",
   "history": []
@@ -8249,6 +8253,14 @@
  },
  "56886": {
   "path": "liga/regionalliga-west/bestenspiele-ue35-weiblich-finale/",
+  "history": []
+ },
+ "56896": {
+  "path": "liga/rheinland-pfalz/a-klasse-koblenz-herren-platzierungsrunde/",
+  "history": []
+ },
+ "56897": {
+  "path": "liga/rheinland-pfalz/test/",
   "history": []
  }
 }
