@@ -8153,6 +8153,14 @@
   "path": "liga/saarland/mixed-u-12-kreisliga-endrunde/",
   "history": []
  },
+ "56845": {
+  "path": "liga/hessen/bezirksliga-u12-endrunde/",
+  "history": []
+ },
+ "56846": {
+  "path": "liga/hessen/kreisliga-u12-endrunde/",
+  "history": []
+ },
  "56847": {
   "path": "liga/saarland/mixed-u-14-landesliga-endrunde/",
   "history": [
@@ -8175,6 +8183,14 @@
  },
  "56851": {
   "path": "liga/rheinland-pfalz/u12-rheinhessen-hauptrunde-2/",
+  "history": []
+ },
+ "56852": {
+  "path": "liga/hessen/bezirksliga-u10-endrunde/",
+  "history": []
+ },
+ "56854": {
+  "path": "liga/hessen/kreisliga-u10-endrunde-gruppe-1/",
   "history": []
  },
  "56855": {
@@ -8299,6 +8315,10 @@
  },
  "56893": {
   "path": "liga/bayern/west-kreisklasse-u16w-platzierungsrunde-sw-we-kk16w-pr-sw-20/",
+  "history": []
+ },
+ "56895": {
+  "path": "liga/hessen/kreisliga-u10-endrunde-gruppe-2/",
   "history": []
  },
  "56897": {
