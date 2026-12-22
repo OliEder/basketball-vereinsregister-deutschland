@@ -6725,8 +6725,16 @@
   "path": "liga/baden-wuerttemberg/bbw4-u20-landesliga-ost/",
   "history": []
  },
+ "56321": {
+  "path": "liga/baden-wuerttemberg/u20-landesliga-play-offs/",
+  "history": []
+ },
  "56322": {
   "path": "liga/baden-wuerttemberg/bbw4-u18-landesliga/",
+  "history": []
+ },
+ "56324": {
+  "path": "liga/baden-wuerttemberg/u18-landesliga-play-offs/",
   "history": []
  },
  "56326": {
@@ -8257,6 +8265,10 @@
   "path": "liga/regionalliga-west/bestenspiele-ue35-weiblich-finale/",
   "history": []
  },
+ "56887": {
+  "path": "liga/niedersachsen/eddyson-christmas-cup-2026/",
+  "history": []
+ },
  "56888": {
   "path": "liga/bayern/west-kreisliga-u14w-finalrunde-we-kl14w-fr-2027/",
   "history": []
@@ -8281,16 +8293,24 @@
   "path": "liga/bayern/west-kreisklasse-u16w-platzierungsrunde-sw-we-kk16w-pr-sw-20/",
   "history": []
  },
- "56896": {
-  "path": "liga/rheinland-pfalz/a-klasse-koblenz-herren-platzierungsrunde/",
-  "history": []
- },
  "56897": {
   "path": "liga/rheinland-pfalz/test/",
   "history": []
  },
  "56898": {
   "path": "liga/bremen/landesliga-high-u14-maennlich/",
+  "history": []
+ },
+ "56902": {
+  "path": "liga/bremen/landesliga-basic-1-u14-maennlich/",
+  "history": []
+ },
+ "56904": {
+  "path": "liga/bremen/landesliga-basic-2-u14-maennlich/",
+  "history": []
+ },
+ "56905": {
+  "path": "liga/rheinland-pfalz/a-klasse-koblenz-herren-platzierungsrunde/",
   "history": []
  }
 }
