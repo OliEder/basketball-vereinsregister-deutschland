@@ -6737,6 +6737,10 @@
   "path": "liga/baden-wuerttemberg/u18-landesliga-play-offs/",
   "history": []
  },
+ "56325": {
+  "path": "liga/baden-wuerttemberg/bbw4-u18-weiblich-play-offs/",
+  "history": []
+ },
  "56326": {
   "path": "liga/baden-wuerttemberg/bbw4-u18-bezirksliga-nord/",
   "history": []
@@ -6863,6 +6867,10 @@
  },
  "56358": {
   "path": "liga/baden-wuerttemberg/bbw4-u10-bezirksliga-west/",
+  "history": []
+ },
+ "56375": {
+  "path": "liga/baden-wuerttemberg/bbw4-u14-weiblich-play-offs/",
   "history": []
  },
  "56403": {
@@ -8311,6 +8319,10 @@
  },
  "56905": {
   "path": "liga/rheinland-pfalz/a-klasse-koblenz-herren-platzierungsrunde/",
+  "history": []
+ },
+ "56907": {
+  "path": "liga/rheinland-pfalz/a-klasse-koblenz-herren-aufstiegsrunde/",
   "history": []
  }
 }
