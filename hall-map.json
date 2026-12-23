@@ -362,9 +362,9 @@
   "history": []
  },
  "291": {
-  "path": "halle/bremen/bremerhaven/basketballschule-291/",
+  "path": "halle/niedersachsen/bremerhaven/basketballschule/",
   "history": [
-   "halle/niedersachsen/bremerhaven/basketballschule/"
+   "halle/bremen/bremerhaven/basketballschule-291/"
   ]
  },
  "292": {
@@ -8344,6 +8344,10 @@
  },
  "107436": {
   "path": "halle/hessen/fulda/gellingshalle/",
+  "history": []
+ },
+ "107440": {
+  "path": "halle/hessen/giessen/turnhalle-ost/",
   "history": []
  },
  "107446": {
