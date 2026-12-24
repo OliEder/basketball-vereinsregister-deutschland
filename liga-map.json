@@ -5659,6 +5659,18 @@
   "path": "liga/baden-wuerttemberg/bbw-u12m-jol-gruppe-c/",
   "history": []
  },
+ "55677": {
+  "path": "liga/baden-wuerttemberg/bbw-u12-oberliga-platzierung-gruppe-a/",
+  "history": []
+ },
+ "55678": {
+  "path": "liga/baden-wuerttemberg/bbw-u12-oberliga-endrunde/",
+  "history": []
+ },
+ "55679": {
+  "path": "liga/baden-wuerttemberg/bbw-u12-oberliga-platzierung-gruppe-b/",
+  "history": []
+ },
  "55684": {
   "path": "liga/saarland/maennliche-u-18-landesliga-saar/",
   "history": []
@@ -6873,6 +6885,14 @@
   "path": "liga/baden-wuerttemberg/bbw4-u14-weiblich-play-offs/",
   "history": []
  },
+ "56385": {
+  "path": "liga/baden-wuerttemberg/bbw4-u16-bl-endrunde-ost/",
+  "history": []
+ },
+ "56386": {
+  "path": "liga/baden-wuerttemberg/bbw4-u16-bl-endrunde-west/",
+  "history": []
+ },
  "56403": {
   "path": "liga/niedersachsen/regionspokal-goettingen-herren/",
   "history": []
@@ -7891,6 +7911,10 @@
  },
  "56757": {
   "path": "liga/mecklenburg-vorpommern/3-x-3-vereinsmeisterschaft/",
+  "history": []
+ },
+ "56759": {
+  "path": "liga/rheinland-pfalz/rheinland-meisterschaft-u14w/",
   "history": []
  },
  "56760": {
