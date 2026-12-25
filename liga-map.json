@@ -2473,6 +2473,34 @@
   "path": "liga/bremen/regionsliga-nord-u10/",
   "history": []
  },
+ "54190": {
+  "path": "liga/bremen/regionsliga-mu14-high-rot/",
+  "history": []
+ },
+ "54191": {
+  "path": "liga/bremen/regionsliga-mu14-high-gelb/",
+  "history": []
+ },
+ "54192": {
+  "path": "liga/bremen/regionsliga-mu14-low-gruen/",
+  "history": []
+ },
+ "54193": {
+  "path": "liga/bremen/regionsliga-mu12-high-rot/",
+  "history": []
+ },
+ "54194": {
+  "path": "liga/bremen/regionsliga-mu12-high-gelb/",
+  "history": []
+ },
+ "54195": {
+  "path": "liga/bremen/regionsliga-mu12-low-blau/",
+  "history": []
+ },
+ "54196": {
+  "path": "liga/bremen/regionsliga-mu12-low-gruen/",
+  "history": []
+ },
  "54197": {
   "path": "liga/bremen/regionsklasse-sued-herren/",
   "history": []
@@ -6883,6 +6911,14 @@
  },
  "56375": {
   "path": "liga/baden-wuerttemberg/bbw4-u14-weiblich-play-offs/",
+  "history": []
+ },
+ "56376": {
+  "path": "liga/baden-wuerttemberg/bbw4-u14-bl-endrunde-ost/",
+  "history": []
+ },
+ "56377": {
+  "path": "liga/baden-wuerttemberg/bbw4-u14-bl-endrunde-west/",
   "history": []
  },
  "56385": {
