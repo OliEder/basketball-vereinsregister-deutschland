@@ -535,6 +535,10 @@
   "path": "liga/baden-wuerttemberg/bbw2-u10-herbstrunde/",
   "history": []
  },
+ "53060": {
+  "path": "liga/baden-wuerttemberg/bbw2-u10-winterrunde/",
+  "history": []
+ },
  "53063": {
   "path": "liga/baden-wuerttemberg/bbw2-u12-sued-bronze/",
   "history": []
@@ -6909,12 +6913,24 @@
   "path": "liga/baden-wuerttemberg/bbw4-u10-bezirksliga-west/",
   "history": []
  },
+ "56359": {
+  "path": "liga/baden-wuerttemberg/bbw4-u10-bl-endrunde-ost/",
+  "history": []
+ },
+ "56360": {
+  "path": "liga/baden-wuerttemberg/bbw4-u10-bl-endrunde-west/",
+  "history": []
+ },
  "56364": {
   "path": "liga/baden-wuerttemberg/bbw4-u12-bl-endrunde-ost/",
   "history": []
  },
  "56365": {
   "path": "liga/baden-wuerttemberg/bbw4-u12-bl-endrunde-west/",
+  "history": []
+ },
+ "56372": {
+  "path": "liga/baden-wuerttemberg/bbw4-u12-weiblich-endrunde/",
   "history": []
  },
  "56375": {
