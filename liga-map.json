@@ -643,6 +643,14 @@
   "path": "liga/hessen/landesliga-weiblich-u16/",
   "history": []
  },
+ "53219": {
+  "path": "liga/regionalliga-suedwest/u18m-regionalliga-suedwest-nord/",
+  "history": []
+ },
+ "53225": {
+  "path": "liga/regionalliga-suedwest/regionalliga-suedwest-ue40w/",
+  "history": []
+ },
  "53229": {
   "path": "liga/regionalliga-suedwest/1-regionalliga-suedwest-halbfinale/",
   "history": []
@@ -6933,6 +6941,10 @@
   "path": "liga/baden-wuerttemberg/bbw4-u12-weiblich-endrunde/",
   "history": []
  },
+ "56373": {
+  "path": "liga/baden-wuerttemberg/bbw4-u12-weiblich-platzierung/",
+  "history": []
+ },
  "56375": {
   "path": "liga/baden-wuerttemberg/bbw4-u14-weiblich-play-offs/",
   "history": []
@@ -7868,8 +7880,10 @@
   "history": []
  },
  "56727": {
-  "path": "liga/bundesligen/jugend-m14-l2/",
-  "history": []
+  "path": "liga/hamburg/jugend-m14-l2/",
+  "history": [
+   "liga/bundesligen/jugend-m14-l2/"
+  ]
  },
  "56728": {
   "path": "liga/hamburg/jugend-m14-l1/",
