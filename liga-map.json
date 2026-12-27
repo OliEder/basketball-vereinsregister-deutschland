@@ -647,6 +647,22 @@
   "path": "liga/regionalliga-suedwest/u18m-regionalliga-suedwest-nord/",
   "history": []
  },
+ "53220": {
+  "path": "liga/regionalliga-suedwest/u16m-regionalliga-suedwest-nord/",
+  "history": []
+ },
+ "53221": {
+  "path": "liga/regionalliga-suedwest/u16w-regionalliga-suedwest-nord/",
+  "history": []
+ },
+ "53222": {
+  "path": "liga/regionalliga-suedwest/u14m-regionalliga-suedwest-nord/",
+  "history": []
+ },
+ "53223": {
+  "path": "liga/regionalliga-suedwest/u14w-regionalliga-suedwest-nord/",
+  "history": []
+ },
  "53225": {
   "path": "liga/regionalliga-suedwest/regionalliga-suedwest-ue40w/",
   "history": []
@@ -6746,16 +6762,22 @@
   "history": []
  },
  "56306": {
-  "path": "liga/rheinland-pfalz/bvp-ue35-herren/",
-  "history": []
+  "path": "liga/rheinland-pfalz/pfalz-ue35-herren/",
+  "history": [
+   "liga/rheinland-pfalz/bvp-ue35-herren/"
+  ]
  },
  "56310": {
-  "path": "liga/rheinland-pfalz/bvp-ue40-herren/",
-  "history": []
+  "path": "liga/rheinland-pfalz/pfalz-ue40-herren/",
+  "history": [
+   "liga/rheinland-pfalz/bvp-ue40-herren/"
+  ]
  },
  "56312": {
-  "path": "liga/rheinland-pfalz/bvp-ue40-damen/",
-  "history": []
+  "path": "liga/rheinland-pfalz/pfalz-ue40-damen/",
+  "history": [
+   "liga/rheinland-pfalz/bvp-ue40-damen/"
+  ]
  },
  "56313": {
   "path": "liga/nordrhein-westfalen/schulspiele/",
@@ -7262,8 +7284,10 @@
   "history": []
  },
  "56500": {
-  "path": "liga/rheinland-pfalz/rheinhessen-ue-35-m/",
-  "history": []
+  "path": "liga/rheinland-pfalz/rheinhessen-ue35-herren/",
+  "history": [
+   "liga/rheinland-pfalz/rheinhessen-ue-35-m/"
+  ]
  },
  "56502": {
   "path": "liga/schleswig-holstein/bvsh-testliga/",
@@ -7508,12 +7532,16 @@
   ]
  },
  "56607": {
-  "path": "liga/rheinland-pfalz/bvrp-meisterschaft-ue-35-herren/",
-  "history": []
+  "path": "liga/rheinland-pfalz/bvrp-ue35-herren/",
+  "history": [
+   "liga/rheinland-pfalz/bvrp-meisterschaft-ue-35-herren/"
+  ]
  },
  "56608": {
-  "path": "liga/rheinland-pfalz/bvrp-meisterschaft-ue-40-herren/",
-  "history": []
+  "path": "liga/rheinland-pfalz/bvrp-ue40-herren/",
+  "history": [
+   "liga/rheinland-pfalz/bvrp-meisterschaft-ue-40-herren/"
+  ]
  },
  "56610": {
   "path": "liga/baden-wuerttemberg/bbw1-u10mix-turnierrunde/",
@@ -7620,8 +7648,10 @@
   "history": []
  },
  "56638": {
-  "path": "liga/rheinland-pfalz/bvrp-meisterschaft-ue-40-weiblich/",
-  "history": []
+  "path": "liga/rheinland-pfalz/bvrp-ue40-damen/",
+  "history": [
+   "liga/rheinland-pfalz/bvrp-meisterschaft-ue-40-weiblich/"
+  ]
  },
  "56639": {
   "path": "liga/thueringen/landesverbandsturnier-jahrgang-2012/",
@@ -7814,12 +7844,16 @@
   "history": []
  },
  "56707": {
-  "path": "liga/rheinland-pfalz/bvrp-bv-saar-meisterschaft-ue-35m/",
-  "history": []
+  "path": "liga/rheinland-pfalz/bvrp-bvsaar-ue35-herren/",
+  "history": [
+   "liga/rheinland-pfalz/bvrp-bv-saar-meisterschaft-ue-35m/"
+  ]
  },
  "56708": {
-  "path": "liga/rheinland-pfalz/bvrp-bv-saar-meisterschaft-ue-40m/",
-  "history": []
+  "path": "liga/rheinland-pfalz/bvrp-bvsaar-ue40-herren/",
+  "history": [
+   "liga/rheinland-pfalz/bvrp-bv-saar-meisterschaft-ue-40m/"
+  ]
  },
  "56709": {
   "path": "liga/rheinland-pfalz/u12-mix-trier-hauptrunde/",
@@ -8473,6 +8507,34 @@
  },
  "56907": {
   "path": "liga/rheinland-pfalz/a-klasse-koblenz-herren-aufstiegsrunde/",
+  "history": []
+ },
+ "56908": {
+  "path": "liga/nordrhein-westfalen/jugendkreisliga-u18-maennlich-gruppe-c/",
+  "history": []
+ },
+ "56915": {
+  "path": "liga/nordrhein-westfalen/jugendkreisliga-u16-maennlich-gruppe-d/",
+  "history": []
+ },
+ "56916": {
+  "path": "liga/nordrhein-westfalen/jugendkreisliga-u16-maennlich-gruppe-e/",
+  "history": []
+ },
+ "56917": {
+  "path": "liga/nordrhein-westfalen/jugendkreisliga-u14-offen-gruppe-d/",
+  "history": []
+ },
+ "56918": {
+  "path": "liga/nordrhein-westfalen/jugendkreisliga-u14-offen-gruppe-e/",
+  "history": []
+ },
+ "56920": {
+  "path": "liga/nordrhein-westfalen/jugendkreisliga-u12-offen-gruppe-d/",
+  "history": []
+ },
+ "56922": {
+  "path": "liga/nordrhein-westfalen/jugendkreisliga-u12-offen-gruppe-e/",
   "history": []
  }
 }
