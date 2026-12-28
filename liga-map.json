@@ -5475,6 +5475,10 @@
   "path": "liga/mecklenburg-vorpommern/landesliga-herren-ost/",
   "history": []
  },
+ "55546": {
+  "path": "liga/mecklenburg-vorpommern/playoffs-landesliga-herren/",
+  "history": []
+ },
  "55547": {
   "path": "liga/nordrhein-westfalen/kreisliga-ms-u10-offen-gruppe-a/",
   "history": []
@@ -5567,6 +5571,10 @@
   "path": "liga/mecklenburg-vorpommern/oberliga-u16-mix/",
   "history": []
  },
+ "55583": {
+  "path": "liga/mecklenburg-vorpommern/playoffs-oberliga-u16-mix/",
+  "history": []
+ },
  "55585": {
   "path": "liga/mecklenburg-vorpommern/oberliga-u16-weiblich/",
   "history": []
@@ -5577,6 +5585,22 @@
  },
  "55590": {
   "path": "liga/mecklenburg-vorpommern/landesliga-u14-mix/",
+  "history": []
+ },
+ "55592": {
+  "path": "liga/mecklenburg-vorpommern/playoffs-oberliga-herren/",
+  "history": []
+ },
+ "55594": {
+  "path": "liga/mecklenburg-vorpommern/playoffs-landesliga-u14-mix/",
+  "history": []
+ },
+ "55596": {
+  "path": "liga/mecklenburg-vorpommern/playoffs-oberliga-u14-mix/",
+  "history": []
+ },
+ "55600": {
+  "path": "liga/mecklenburg-vorpommern/playoffs-oberliga-u16-weiblich/",
   "history": []
  },
  "55601": {
@@ -8385,6 +8409,14 @@
   "path": "liga/hamburg/jugend-m10d/",
   "history": []
  },
+ "56872": {
+  "path": "liga/bundesligen/nbbl-relegation-nord/",
+  "history": []
+ },
+ "56873": {
+  "path": "liga/bundesligen/nbbl-relegation-sued/",
+  "history": []
+ },
  "56874": {
   "path": "liga/hamburg/jugend-m14-c2/",
   "history": []
@@ -8535,6 +8567,10 @@
  },
  "56922": {
   "path": "liga/nordrhein-westfalen/jugendkreisliga-u12-offen-gruppe-e/",
+  "history": []
+ },
+ "56926": {
+  "path": "liga/baden-wuerttemberg/bbw3-u8m-kreisliga-b/",
   "history": []
  }
 }
