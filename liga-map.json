@@ -623,6 +623,14 @@
   "path": "liga/bundesligen/wnbl-gruppe-3/",
   "history": []
  },
+ "53170": {
+  "path": "liga/bundesligen/jbbl-relegation-sued/",
+  "history": []
+ },
+ "53172": {
+  "path": "liga/bundesligen/jbbl-relegation-nord/",
+  "history": []
+ },
  "53213": {
   "path": "liga/hessen/oberliga-weiblich-u18/",
   "history": []
@@ -6975,12 +6983,20 @@
   "path": "liga/baden-wuerttemberg/bbw4-u10-bl-endrunde-west/",
   "history": []
  },
+ "56363": {
+  "path": "liga/baden-wuerttemberg/bbw4-u10-platz-nord/",
+  "history": []
+ },
  "56364": {
   "path": "liga/baden-wuerttemberg/bbw4-u12-bl-endrunde-ost/",
   "history": []
  },
  "56365": {
   "path": "liga/baden-wuerttemberg/bbw4-u12-bl-endrunde-west/",
+  "history": []
+ },
+ "56367": {
+  "path": "liga/baden-wuerttemberg/bbw4-u12-platz-ost/",
   "history": []
  },
  "56372": {
@@ -7001,6 +7017,10 @@
  },
  "56377": {
   "path": "liga/baden-wuerttemberg/bbw4-u14-bl-endrunde-west/",
+  "history": []
+ },
+ "56379": {
+  "path": "liga/baden-wuerttemberg/bbw4-u14-platz-nordost/",
   "history": []
  },
  "56385": {
@@ -8571,6 +8591,14 @@
  },
  "56926": {
   "path": "liga/baden-wuerttemberg/bbw3-u8m-kreisliga-b/",
+  "history": []
+ },
+ "56928": {
+  "path": "liga/baden-wuerttemberg/bbw4-u12-platz-nord-2/",
+  "history": []
+ },
+ "56929": {
+  "path": "liga/baden-wuerttemberg/bbw4-u12-platz-nordost/",
   "history": []
  }
 }
