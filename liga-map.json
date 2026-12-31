@@ -7011,6 +7011,10 @@
   "path": "liga/baden-wuerttemberg/bbw4-u12-platz-ost/",
   "history": []
  },
+ "56369": {
+  "path": "liga/baden-wuerttemberg/bbw4-u12-platz-nordwest/",
+  "history": []
+ },
  "56372": {
   "path": "liga/baden-wuerttemberg/bbw4-u12-weiblich-endrunde/",
   "history": []
@@ -7035,12 +7039,20 @@
   "path": "liga/baden-wuerttemberg/bbw4-u14-platz-nordost/",
   "history": []
  },
+ "56380": {
+  "path": "liga/baden-wuerttemberg/bbw4-u14-platz-ost/",
+  "history": []
+ },
  "56385": {
   "path": "liga/baden-wuerttemberg/bbw4-u16-bl-endrunde-ost/",
   "history": []
  },
  "56386": {
   "path": "liga/baden-wuerttemberg/bbw4-u16-bl-endrunde-west/",
+  "history": []
+ },
+ "56388": {
+  "path": "liga/baden-wuerttemberg/bbw4-u16-platz-ost/",
   "history": []
  },
  "56392": {
@@ -8615,6 +8627,10 @@
  },
  "56930": {
   "path": "liga/baden-wuerttemberg/bbw3-u14m-kreisliga-b2/",
+  "history": []
+ },
+ "56933": {
+  "path": "liga/baden-wuerttemberg/bbw4-u14-weiblich-platzierung/",
   "history": []
  }
 }
