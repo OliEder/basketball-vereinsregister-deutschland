@@ -2241,6 +2241,18 @@
   "path": "liga/baden-wuerttemberg/bbw3-kreisliga-b-4-maenner/",
   "history": []
  },
+ "53997": {
+  "path": "liga/baden-wuerttemberg/bbw3-u14m-kreisliga-b1/",
+  "history": []
+ },
+ "53998": {
+  "path": "liga/baden-wuerttemberg/bbw3-u12m-kreisliga-b/",
+  "history": []
+ },
+ "54002": {
+  "path": "liga/baden-wuerttemberg/bbw3-u10m-kreisliga-b/",
+  "history": []
+ },
  "54005": {
   "path": "liga/baden-wuerttemberg/bbw3-testspiele-nordwuerttemberg/",
   "history": []
@@ -8599,6 +8611,10 @@
  },
  "56929": {
   "path": "liga/baden-wuerttemberg/bbw4-u12-platz-nordost/",
+  "history": []
+ },
+ "56930": {
+  "path": "liga/baden-wuerttemberg/bbw3-u14m-kreisliga-b2/",
   "history": []
  }
 }
