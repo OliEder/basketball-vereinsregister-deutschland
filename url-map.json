@@ -785,6 +785,10 @@
   "path": "nordrhein-westfalen/neunkirchen-seelscheid/tsv-seelscheid-1920/",
   "history": []
  },
+ "482": {
+  "path": "saarland/weitere/bbc-bous/",
+  "history": []
+ },
  "484": {
   "path": "baden-wuerttemberg/bretten/turnverein-1846-bretten/",
   "history": []
@@ -4225,6 +4229,10 @@
   "path": "schleswig-holstein/gettorf/gettorfer-tv-von-1889/",
   "history": []
  },
+ "2681": {
+  "path": "nordrhein-westfalen/weitere/turnverein-olpe-1848/",
+  "history": []
+ },
  "2690": {
   "path": "rheinland-pfalz/idar-oberstein/tv-oberstein/",
   "history": []
@@ -7599,6 +7607,10 @@
  },
  "5423": {
   "path": "sachsen-anhalt/weitere/ascherslebener-ballsportclub/",
+  "history": []
+ },
+ "5427": {
+  "path": "niedersachsen/weitere/sg-freren/",
   "history": []
  }
 }

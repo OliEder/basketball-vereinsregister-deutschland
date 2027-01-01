@@ -7035,12 +7035,20 @@
   "path": "liga/baden-wuerttemberg/bbw4-u14-bl-endrunde-west/",
   "history": []
  },
+ "56378": {
+  "path": "liga/baden-wuerttemberg/bbw4-u14-platz-nordwest/",
+  "history": []
+ },
  "56379": {
   "path": "liga/baden-wuerttemberg/bbw4-u14-platz-nordost/",
   "history": []
  },
  "56380": {
   "path": "liga/baden-wuerttemberg/bbw4-u14-platz-ost/",
+  "history": []
+ },
+ "56381": {
+  "path": "liga/baden-wuerttemberg/bbw4-u14-platz-sued/",
   "history": []
  },
  "56385": {
@@ -7051,8 +7059,20 @@
   "path": "liga/baden-wuerttemberg/bbw4-u16-bl-endrunde-west/",
   "history": []
  },
+ "56387": {
+  "path": "liga/baden-wuerttemberg/bbw4-u16-platz-nord/",
+  "history": []
+ },
  "56388": {
   "path": "liga/baden-wuerttemberg/bbw4-u16-platz-ost/",
+  "history": []
+ },
+ "56389": {
+  "path": "liga/baden-wuerttemberg/bbw4-u16-platz-sued/",
+  "history": []
+ },
+ "56390": {
+  "path": "liga/baden-wuerttemberg/bbw4-u16-platz-west/",
   "history": []
  },
  "56392": {
@@ -8631,6 +8651,14 @@
  },
  "56933": {
   "path": "liga/baden-wuerttemberg/bbw4-u14-weiblich-platzierung/",
+  "history": []
+ },
+ "56934": {
+  "path": "liga/baden-wuerttemberg/bbw4-u14-platz-suedwest/",
+  "history": []
+ },
+ "56935": {
+  "path": "liga/nordrhein-westfalen/bbk-koeln-u16-fortgeschritten-runde-zwei/",
   "history": []
  }
 }

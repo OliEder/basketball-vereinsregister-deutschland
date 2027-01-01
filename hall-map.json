@@ -12594,8 +12594,10 @@
   "history": []
  },
  "109564": {
-  "path": "halle/weitere/freren/dreifeldhalle/",
-  "history": []
+  "path": "halle/niedersachsen/freren/dreifeldhalle/",
+  "history": [
+   "halle/weitere/freren/dreifeldhalle/"
+  ]
  },
  "109566": {
   "path": "halle/niedersachsen/northeim/schuhwallhalle/",
